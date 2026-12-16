@@ -369,11 +369,11 @@
                     <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/90 border border-terracotta-500/40 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                         <div class="flex items-center gap-4">
                             <div class="w-20 h-20 rounded-full bg-white p-0.5 shadow-lg ring-2 ring-terracotta-500/60 shrink-0 overflow-hidden">
-                                <img id="cms-logo-preview" data-yayasan-logo src="" alt="Preview Logo Yayasan Imanul Haq" class="w-full h-full object-contain">
+                                <img id="cms-logo-preview" data-yayasan-logo src="./logoimanulhaq.png" alt="Preview Logo Yayasan Imanul Haq" class="w-full h-full object-contain">
                             </div>
                             <div>
                                 <span class="text-xs font-extrabold uppercase tracking-wider text-terracotta-500 block">Logo Resmi Yayasan Imanul Haq (٢٠٠٣)</span>
-                                <p class="text-xs text-slate-300 mt-1">Logo aktif yang tampil di seluruh website. Anda dapat mengunggah file gambar logo baru atau menggunakan logo resmi bawaan.</p>
+                                <p class="text-xs text-slate-300 mt-1">Default: <code class="text-terracotta-300">./logoimanulhaq.png</code>. Anda juga dapat mengunggah file gambar logo baru atau mengembalikannya kapan saja.</p>
                             </div>
                         </div>
                         <div class="flex flex-wrap items-center gap-2.5 shrink-0">
@@ -384,13 +384,11 @@
                             </label>
                             <button type="button" onclick="resetCmsLogoToOfficial()" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 text-xs font-bold transition-colors">
                                 <i data-lucide="refresh-cw" class="w-4 h-4 text-emerald-400"></i>
-                                <span>Gunakan Logo Resmi Bawaan</span>
+                                <span>Gunakan logoimanulhaq.png</span>
                             </button>
                         </div>
                     </div>
 
-                    <!-- Pengaturan Foto Utama Masjid Al-Muhajirin (GitHub: masjid.jpeg) -->
-                    <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/90 border border-emerald-700/50 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <!-- Pengaturan Foto Utama Masjid & Area TKIT/TPQ -->
                     <div class="grid md:grid-cols-2 gap-4 p-4 sm:p-5 rounded-2xl bg-slate-900/90 border border-emerald-700/40">
                         <div class="space-y-2">
@@ -399,7 +397,7 @@
                                 <img id="cms-masjid-preview" src="./masjid.jpg" alt="Preview Masjid Al-Muhajirin" class="w-20 h-14 rounded-xl object-cover border border-slate-700 shrink-0 bg-emerald-950">
                                 <input type="text" id="cms-masjid-photo" placeholder="./masjid.jpg" class="w-full px-3.5 py-2 rounded-xl bg-slate-800 border border-slate-700 text-xs text-white">
                             </div>
-                            <p class="text-[11px] text-slate-400">Default: <code class="text-emerald-300">./masjid.jpg</code> (otomatis terhubung ke GitHub Pages).</p>
+                            <p class="text-[11px] text-slate-400">Default: <code class="text-emerald-300">./masjid.jpg</code> (otomatis terhubung ke repo GitHub).</p>
                         </div>
                         <div class="space-y-2">
                             <label class="block text-xs font-extrabold uppercase tracking-wider text-terracotta-500">Foto Area Bermain & Belajar TKIT/TPQ</label>
@@ -409,6 +407,50 @@
                             </div>
                             <p class="text-[11px] text-slate-400">Default: <code class="text-terracotta-300">./imanulhaq.jpg</code> (playground & ruang belajar ceria).</p>
                         </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Nama Yayasan</label>
+                            <input type="text" id="cms-yayasan-name" required class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Tagline Yayasan</label>
+                            <input type="text" id="cms-yayasan-tagline" required class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Judul Utama Beranda (Hero)</label>
+                        <input type="text" id="cms-hero-title" required class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Deskripsi Singkat Beranda</label>
+                        <textarea id="cms-hero-desc" rows="2" required class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white"></textarea>
+                    </div>
+
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div class="p-3.5 rounded-2xl bg-slate-900 border border-slate-700 space-y-2">
+                            <span class="text-[11px] font-bold text-emerald-400 uppercase">Statistik 1</span>
+                            <input type="text" id="cms-stat1-val" class="w-full px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-sm font-bold text-white">
+                            <input type="text" id="cms-stat1-lbl" class="w-full px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs text-slate-300">
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-slate-900 border border-slate-700 space-y-2">
+                            <span class="text-[11px] font-bold text-terracotta-500 uppercase">Statistik 2</span>
+                            <input type="text" id="cms-stat2-val" class="w-full px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-sm font-bold text-white">
+                            <input type="text" id="cms-stat2-lbl" class="w-full px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs text-slate-300">
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-slate-900 border border-slate-700 space-y-2">
+                            <span class="text-[11px] font-bold text-emerald-400 uppercase">Statistik 3</span>
+                            <input type="text" id="cms-stat3-val" class="w-full px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-sm font-bold text-white">
+                            <input type="text" id="cms-stat3-lbl" class="w-full px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs text-slate-300">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Sejarah & Khidmat Yayasan</label>
+                        <textarea id="cms-profil-sejarah" rows="3" required class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white"></textarea>
                     </div>
 
                     <div class="grid md:grid-cols-2 gap-4">
@@ -1548,12 +1590,8 @@
                     <div class="flex flex-wrap items-center justify-between gap-2">
                         <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider">Foto Dokumentasi Kegiatan</label>
                         <div class="flex flex-wrap items-center gap-1.5">
-                            <button type="button" onclick="applyNewsPresetPhoto('masjid')" class="px-2.5 py-1 rounded-lg bg-emerald-100 hover:bg-emerald-200 text-emerald-900 text-[11px] font-bold transition-colors">
-                                + Foto Masjid (masjid.jpg)
-                            </button>
-                            <button type="button" onclick="applyNewsPresetPhoto('tkit')" class="px-2.5 py-1 rounded-lg bg-terracotta-100 hover:bg-terracotta-200 text-terracotta-700 text-[11px] font-bold transition-colors">
-                                + Foto TKIT (imanulhaq.jpg)
-                            </button>
+                            <button type="button" onclick="setNewsPresetPhoto('./masjid.jpg')" class="px-2.5 py-1 rounded-lg bg-emerald-100 hover:bg-emerald-200 text-emerald-900 text-[11px] font-bold transition-colors">+ Foto Masjid</button>
+                            <button type="button" onclick="setNewsPresetPhoto('./imanulhaq.jpg')" class="px-2.5 py-1 rounded-lg bg-terracotta-100 hover:bg-terracotta-200 text-terracotta-800 text-[11px] font-bold transition-colors">+ Foto Area TKIT</button>
                         </div>
                     </div>
                     <div class="grid sm:grid-cols-2 gap-3 items-center">
@@ -1569,9 +1607,9 @@
                         </div>
                     </div>
                     <div class="flex items-center gap-4 pt-1">
-                        <img id="news-image-preview" src="" alt="Preview" class="w-28 h-20 object-cover rounded-xl border border-slate-200 bg-emerald-950">
+                        <img id="news-image-preview" src="./masjid.jpg" alt="Preview" class="w-28 h-20 object-cover rounded-xl border border-slate-200 bg-emerald-950">
                         <p class="text-[11px] text-slate-500">
-                            Pilih file gambar dari perangkat Anda, gunakan tombol preset foto resmi repository, atau masukkan path/URL gambar.
+                            Pilih file gambar dari perangkat, gunakan tombol cepat <strong>+ Foto Masjid</strong> / <strong>+ Foto Area TKIT</strong>, atau masukkan URL gambar.
                         </p>
                     </div>
                 </div>
@@ -1815,155 +1853,60 @@
             sosial: createSvgIllustration('sosial')
         };
 
-        // --- SMART MULTI-PATH LOADER UNTUK GITHUB PAGES (https://pungpurwanto.github.io/imanulhaq/) ---
+        // --- SMART MULTI-STEP IMAGE LOADER (GITHUB PAGES + LOCAL + SVG FALLBACK) ---
         const GITHUB_PAGES_BASE = 'https://pungpurwanto.github.io/imanulhaq';
 
-        function applySmartImageWithFallback(imgEl, primarySrc, type) {
-            if (!imgEl) return;
-            const candidates = [];
-            if (primarySrc) candidates.push(primarySrc);
-
-            if (type === 'masjid') {
-                candidates.push(
-                    './masjid.jpg',
-                    'masjid.jpg',
-                    `${GITHUB_PAGES_BASE}/masjid.jpg`,
-                    './Masjid.jpg',
-                    `${GITHUB_PAGES_BASE}/Masjid.jpg`
-                );
-            } else if (type === 'tkit') {
-                candidates.push(
-                    './imanulhaq.jpg',
-                    'imanulhaq.jpg',
-                    `${GITHUB_PAGES_BASE}/imanulhaq.jpg`,
-                    './Imanulhaq.jpg',
-                    `${GITHUB_PAGES_BASE}/Imanulhaq.jpg`
-                );
-            }
-
-            const uniqueCandidates = [...new Set(candidates.filter(Boolean))];
-            let idx = 0;
-
-            imgEl.onerror = function() {
-                idx++;
-                if (idx < uniqueCandidates.length) {
-                    this.src = uniqueCandidates[idx];
-                } else {
-                    this.onerror = null;
-                    this.src = type === 'tkit' ? SVG_ASSETS.tkit : SVG_ASSETS.masjid;
-                }
+        function handleSmartImgError(imgEl, type) {
+            const step = parseInt(imgEl.dataset.fallbackStep || '0', 10);
+            const filenameMap = {
+                logo: 'logoimanulhaq.png',
+                masjid: 'masjid.jpg',
+                imanulhaq: 'imanulhaq.jpg'
+            };
+            const svgMap = {
+                logo: OFFICIAL_LOGO_DATA_URI,
+                masjid: SVG_ASSETS.masjid,
+                imanulhaq: SVG_ASSETS.tkit
             };
 
-            imgEl.src = uniqueCandidates[0];
+            const file = filenameMap[type] || 'masjid.jpg';
+            const fallbackSvg = svgMap[type] || SVG_ASSETS.masjid;
+            const currentSrc = imgEl.getAttribute('src') || '';
+
+            if (step === 0) {
+                imgEl.dataset.fallbackStep = '1';
+                if (currentSrc.startsWith('http')) {
+                    imgEl.src = `./${file}`;
+                } else {
+                    imgEl.src = `${GITHUB_PAGES_BASE}/${file}`;
+                }
+            } else {
+                imgEl.onerror = null;
+                imgEl.src = fallbackSvg;
+            }
         }
 
-        function resolveNewsImageSrc(src) {
-            if (!src) return SVG_ASSETS.masjid;
-            if (src === './masjid.jpg' || src === 'masjid.jpg') {
-                return window.location.protocol === 'file:' ? `${GITHUB_PAGES_BASE}/masjid.jpg` : './masjid.jpg';
-            }
-            if (src === './imanulhaq.jpg' || src === 'imanulhaq.jpg') {
-                return window.location.protocol === 'file:' ? `${GITHUB_PAGES_BASE}/imanulhaq.jpg` : './imanulhaq.jpg';
-            }
-            return src;
-        }
-
-        function getNewsFallbackSvg(item) {
-            if (item.category === 'Pendidikan TKIT') return SVG_ASSETS.tkit;
-            if (item.category === 'Pendidikan TPQ') return SVG_ASSETS.tpq;
-            if (item.category === 'Sosial Kemasyarakatan') return SVG_ASSETS.sosial;
-            return SVG_ASSETS.masjid;
+        function attachSmartImage(imgEl, preferredSrc, type) {
+            if (!imgEl) return;
+            imgEl.dataset.fallbackStep = '0';
+            imgEl.onerror = function() {
+                handleSmartImgError(this, type);
+            };
+            imgEl.src = preferredSrc;
         }
 
         // --- 2. DEFAULT DATA CMS (KONTEN WEBSITE) ---
-        const CMS_STORAGE_KEY = 'imanulhaq_cms_v8';
+        const CMS_STORAGE_KEY = 'imanulhaq_cms_v9';
 
         const DEFAULT_CMS_DATA = {
-            logoUrl: OFFICIAL_LOGO_DATA_URI,
+            logoUrl: './logoimanulhaq.png',
             masjidPhoto: './masjid.jpg',
             tkitPhoto: './imanulhaq.jpg',
             yayasanName: 'YAYASAN IMANULHAQ',
             yayasanTagline: 'Pendidikan & Sosial Kemasyarakatan',
-            heroTitle: "Membentuk Generasi Qur'ani & Menebar Manfaat Sosial Umat",
-            heroDesc: "Yayasan Imanulhaq hadir di tengah warga Perum Telaga Murni Blok E, Cikarang Barat, Kabupaten Bekasi sebagai pusat pendidikan anak Islami melalui TKIT Imanulhaq dan TPQ Imanulhaq serta gerakan kepedulian sosial kemasyarakatan.",
-            stat1Val: '2 Unit',
-            stat1Lbl: 'TKIT & TPQ Terpadu',
-            stat2Val: '150+',
-            stat2Lbl: 'Siswa & Santri Aktif',
-            stat3Val: 'Sejak 2003',
-            stat3Lbl: 'Masjid Al-Muhajirin',
-            profilSejarah: "Berawal dari semangat jamaah Masjid Al-Muhajirin Perum Telaga Murni Blok E sejak tahun 2003 (٢٠٠٣ M) untuk menyediakan pendidikan Islami berkualitas bagi putra-putri warga, Yayasan Imanulhaq terus bertumbuh mengelola pendidikan formal anak usia dini (TKIT), pendidikan Al-Qur'an (TPQ), serta layanan sosial umat.",
-            profilVisi: "Mewujudkan lembaga pendidikan dan sosial yang amanah dalam mencetak generasi Qur'ani, cerdas, dan peduli sesama.",
-            profilMisi: [
-                "Menyelenggarakan pendidikan TKIT dan TPQ yang unggul dan berkarakter.",
-                "Membumikan baca tulis dan tahfidz Al-Qur'an sejak usia dini.",
-                "Menggerakkan solidaritas sosial warga Perum Telaga Murni & Cikarang Barat."
-            ],
-            struktur: {
-                pendiri1: 'H. Muanam Ikhrom',
-                pendiri2: 'H. Sukarma',
-                pengawas1: 'Ust. Amrudin',
-                pengawas2: 'Bekti Prasetya',
-                ketua: 'Ust. Tohirin',
-                sekretaris: 'Purwanto',
-                bendahara: 'Suparno',
-                kepalaTkit: 'Tri Dini Juheriyah, S.Pd.',
-                kepalaTpq: 'Siti Kalimah'
-            },
-            tkit: {
-                age: 'Usia 4 – 6 Tahun',
-                desc: 'TKIT Imanulhaq menyelenggarakan pendidikan anak usia dini (Kelompok A usia 4–5 tahun dan Kelompok B usia 5–6 tahun) yang memadukan kurikulum Merdeka PAUD dengan pendidikan karakter Islami, pembiasaan ibadah harian, serta stimulasi kecerdasan majemuk dalam suasana belajar yang ceria dan penuh kasih sayang.',
-                programs: [
-                    'Tahfidz surat pendek (Juz \'Amma) & doa harian',
-                    'Pengenalan huruf Hijaiyah & Iqro\' dasar',
-                    'Praktik shalat dhuha berjamaah & adab Islami',
-                    'Calistung kreatif, motorik & outing class edukatif'
-                ],
-                schedule: [
-                    'Hari Belajar: Senin – Jumat',
-                    'Waktu: 07.30 – 10.30 WIB',
-                    'Kelompok A (4–5 Thn) & Kelompok B (5–6 Thn)',
-                    'Ruang kelas nyaman di Komplek Masjid Al-Muhajirin'
-                ]
-            },
-            tpq: {
-                age: 'Usia TK – SD / Remaja',
-                desc: 'TPQ Imanulhaq berkomitmen membimbing anak-anak dan remaja di lingkungan Perum Telaga Murni agar mampu membaca Al-Qur\'an secara fasih dan tartil sesuai kaidah tajwid, mencintai masjid, serta menghafal surat-surat pilihan dalam Al-Qur\'an.',
-                programs: [
-                    'Kelas Pra-TK & Iqro\' Jilid 1 – 6 (Metode Klasikal & Privat)',
-                    'Kelas Tadarus Al-Qur\'an & Pendalaman Ilmu Tajwid',
-                    'Program Tahfidz Juz 30 & Surat-surat Pilihan',
-                    'Praktik Wudhu, Bacaan Shalat, Kisah Nabi & Akhlak'
-                ],
-                schedule: [
-                    'Hari Belajar: Senin – Jumat',
-                    'Sesi Sore: Pukul 16.00 – 17.30 WIB (Ba\'da Ashar)',
-                    'Evaluasi Kenaikan Jilid & Wisuda Santri Tahunan',
-                    'Dibimbing oleh Ustadz & Ustadzah berpengalaman'
-                ]
-            },
-            sosial: {
-                intro: 'Bersinergi bersama DKM Masjid Al-Muhajirin dan warga Perum Telaga Murni Blok E Cikarang Barat dalam menebar kepedulian sosial yang berkelanjutan.',
-                card1Title: 'Santunan Yatim & Dhuafa',
-                card1Desc: 'Penyaluran santunan rutin dan paket kebutuhan pokok bagi anak yatim serta keluarga prasejahtera di Cikarang Barat.',
-                card2Title: 'Jumat Berkah & Berbagi',
-                card2Desc: 'Program berbagi nasi box dan paket pangan setiap hari Jumat di Komplek Masjid Al-Muhajirin bersama warga Blok E.',
-                card3Title: 'Bakti Sosial & Kesehatan',
-                card3Desc: 'Kerja bakti kebersihan lingkungan Perum Telaga Murni, layanan kesehatan warga, dan aksi tanggap peduli kemanusiaan.',
-                card4Title: 'Zakat, Infak & Sedekah',
-                card4Desc: 'Pengelolaan amanah donasi umat untuk beasiswa santri TPQ/TKIT serta pemakmuran kegiatan dakwah Masjid Al-Muhajirin.'
-            },
-            kontak: {
-                lokasiJudul: 'Komplek Masjid Al-Muhajirin',
-                alamat: 'Perum Telaga Murni Blok E, Kel. Telagamurni, Kec. Cikarang Barat, Kabupaten Bekasi, Jawa Barat',
-                telepon: '0812-8800-1945 (Sekretariat & Info PPDB TKIT / TPQ)',
-                email: 'info@yayasan-imanulhaq.or.id',
-                jam: 'Senin – Sabtu: 07.30 – 17.30 WIB'
-            }
-        };
-
+// ... existing code ... -->
         // --- 3. DEFAULT DATA BERITA ---
-        const NEWS_STORAGE_KEY = 'imanulhaq_news_v6';
+        const NEWS_STORAGE_KEY = 'imanulhaq_news_v7';
 
         const DEFAULT_NEWS = [
             {
@@ -2007,342 +1950,69 @@
                 content: `Bertempat di Aula Sekretariat Komplek Masjid Al-Muhajirin, Perum Telaga Murni Blok E, jajaran Dewan Pendiri, Dewan Pengawas, dan Pengurus Harian Yayasan Imanulhaq menggelar Rapat Kerja Semester.\n\nAgenda utama meliputi peningkatan kualitas sarana belajar TKIT Imanulhaq dan TPQ Imanulhaq, penguatan digitalisasi informasi kegiatan melalui website resmi yayasan, serta perluasan jangkauan program sosial kemasyarakatan di Cikarang Barat.`
             }
         ];
-
-        // --- 4. STATE APLIKASI ---
-        let cmsData = {};
-        let articles = [];
-        let activeCategory = 'Semua';
-        let activeEduUnit = 'all';
-        let isAdminLoggedIn = false;
-        let currentUploadedImageBase64 = '';
-
-        // --- 5. INISIALISASI SAAT HALAMAN DIMUAT ---
-        document.addEventListener('DOMContentLoaded', () => {
-            document.getElementById('current-year').textContent = new Date().getFullYear();
-
-            loadCmsFromStorage();
-            applyCmsToPublicSite();
-
-            loadNewsFromStorage();
-            checkAdminSession();
-            renderPublicNews();
-            renderAdminTable();
-
-            if (window.lucide) {
-                lucide.createIcons();
-            }
-        });
-
+// ... existing code ... -->
         // --- 6. MANAJEMEN DATA CMS (LOCALSTORAGE) ---
         function loadCmsFromStorage() {
             try {
                 const saved = localStorage.getItem(CMS_STORAGE_KEY);
                 cmsData = saved ? JSON.parse(saved) : JSON.parse(JSON.stringify(DEFAULT_CMS_DATA));
-                // Validasi logo & foto utama agar tidak pernah kosong
-                if (!cmsData.logoUrl || typeof cmsData.logoUrl !== 'string' || !cmsData.logoUrl.startsWith('data:image/')) {
-                    cmsData.logoUrl = OFFICIAL_LOGO_DATA_URI;
-                }
+                if (!cmsData.logoUrl) cmsData.logoUrl = './logoimanulhaq.png';
                 if (!cmsData.masjidPhoto) cmsData.masjidPhoto = './masjid.jpg';
                 if (!cmsData.tkitPhoto) cmsData.tkitPhoto = './imanulhaq.jpg';
             } catch (e) {
                 cmsData = JSON.parse(JSON.stringify(DEFAULT_CMS_DATA));
             }
         }
-
-        function saveCmsToStorage() {
-            try {
-                localStorage.setItem(CMS_STORAGE_KEY, JSON.stringify(cmsData));
-            } catch (e) {
-                showToast('Gagal menyimpan ke penyimpanan browser.', 'error');
-            }
-        }
-
-        function getInitials(name) {
-            if (!name) return 'YI';
-            const cleaned = name.replace(/^(H\.|Hj\.|Ust\.|Ustadz|Ustadzah|Drs\.|Ir\.)\s*/i, '').trim();
-            const parts = cleaned.split(/\s+/);
-            if (parts.length === 1) return parts[0].substring(0, 2).toUpperCase();
-            return (parts[0][0] + parts[1][0]).toUpperCase();
-        }
-
+// ... existing code ... -->
         function applyCmsToPublicSite() {
-            // Terapkan Logo Resmi Yayasan ke seluruh elemen [data-yayasan-logo]
-            const activeLogo = (cmsData.logoUrl && cmsData.logoUrl.startsWith('data:image/'))
-                ? cmsData.logoUrl
-                : OFFICIAL_LOGO_DATA_URI;
-
+            // Terapkan Logo Resmi Yayasan (./logoimanulhaq.png -> GitHub Pages -> SVG Fallback)
+            const activeLogo = cmsData.logoUrl || './logoimanulhaq.png';
             document.querySelectorAll('[data-yayasan-logo]').forEach(img => {
-                img.src = activeLogo;
-                img.onerror = function() {
-                    this.onerror = null;
-            // Terapkan Foto Masjid Al-Muhajirin (./masjid.jpg + Smart Multi-Path Loader)
-            const masjidSrc = cmsData.masjidPhoto || './masjid.jpg';
-            ['hero-illustration-img', 'profil-masjid-showcase-img', 'tpq-illustration-img'].forEach(elId => {
-                const el = document.getElementById(elId);
-                applySmartImageWithFallback(el, masjidSrc, 'masjid');
+                attachSmartImage(img, activeLogo, 'logo');
             });
 
-            // Terapkan Foto Area Bermain & Belajar TKIT Imanulhaq (./imanulhaq.jpg + Smart Multi-Path Loader)
+            // Terapkan Foto Masjid Al-Muhajirin (./masjid.jpg -> GitHub Pages -> SVG Fallback)
+            const masjidSrc = cmsData.masjidPhoto || './masjid.jpg';
+            ['hero-illustration-img', 'profil-masjid-showcase-img', 'tpq-illustration-img'].forEach(elId => {
+                attachSmartImage(document.getElementById(elId), masjidSrc, 'masjid');
+            });
+
+            // Terapkan Foto Area Bermain & Belajar TKIT Imanulhaq (./imanulhaq.jpg -> GitHub Pages -> SVG Fallback)
             const tkitSrc = cmsData.tkitPhoto || './imanulhaq.jpg';
             ['tkit-illustration-img', 'profil-tkit-showcase-img'].forEach(elId => {
-                const el = document.getElementById(elId);
-                applySmartImageWithFallback(el, tkitSrc, 'tkit');
+                attachSmartImage(document.getElementById(elId), tkitSrc, 'imanulhaq');
             });
 
             // Identitas & Hero (dengan highlight dua warna Zamrud & Terakota pada judul bawaan)
-            document.getElementById('nav-brand-name').textContent = cmsData.yayasanName;
-            document.getElementById('nav-brand-tagline').textContent = cmsData.yayasanTagline;
-            document.getElementById('footer-brand-name').textContent = cmsData.yayasanName;
-            document.getElementById('footer-brand-tagline').textContent = cmsData.yayasanTagline;
-
-            const heroTitleEl = document.getElementById('public-hero-title');
-            if (cmsData.heroTitle === DEFAULT_CMS_DATA.heroTitle) {
-                heroTitleEl.innerHTML = `Membentuk Generasi <span class="text-emerald-800">Qur'ani</span> & Menebar Manfaat <span class="text-terracotta-500">Sosial Umat</span>`;
-            } else {
-                heroTitleEl.textContent = cmsData.heroTitle;
+// ... existing code ... -->
+        function populateCmsAdminForms() {
+            // Form 1: Logo & Profil
+            const logoPreview = document.getElementById('cms-logo-preview');
+            if (logoPreview) {
+                attachSmartImage(logoPreview, cmsData.logoUrl || './logoimanulhaq.png', 'logo');
             }
-            document.getElementById('public-hero-desc').textContent = cmsData.heroDesc;
-            document.getElementById('public-stat1-val').textContent = cmsData.stat1Val;
-            document.getElementById('public-stat1-lbl').textContent = cmsData.stat1Lbl;
-            document.getElementById('public-stat2-val').textContent = cmsData.stat2Val;
-            document.getElementById('public-stat2-lbl').textContent = cmsData.stat2Lbl;
-            document.getElementById('public-stat3-val').textContent = cmsData.stat3Val;
-            document.getElementById('public-stat3-lbl').textContent = cmsData.stat3Lbl;
 
-            // Profil & Visi Misi
-            document.getElementById('public-profil-sejarah').textContent = cmsData.profilSejarah;
-            document.getElementById('public-profil-visi').textContent = cmsData.profilVisi;
-            const misiListEl = document.getElementById('public-profil-misi-list');
-            misiListEl.innerHTML = (cmsData.profilMisi || []).map(item => `
-                <li class="flex items-start gap-2">
-                    <span class="text-emerald-700 font-bold mt-0.5">•</span>
-                    <span>${escapeHtml(item)}</span>
-                </li>
-            `).join('');
-
-            // Struktur Organisasi
-            const s = cmsData.struktur;
-            document.getElementById('public-pendiri-1').textContent = s.pendiri1;
-            document.getElementById('avatar-pendiri-1').textContent = getInitials(s.pendiri1);
-            document.getElementById('public-pendiri-2').textContent = s.pendiri2;
-            document.getElementById('avatar-pendiri-2').textContent = getInitials(s.pendiri2);
-
-            document.getElementById('public-pengawas-1').textContent = s.pengawas1;
-            document.getElementById('avatar-pengawas-1').textContent = getInitials(s.pengawas1);
-            document.getElementById('public-pengawas-2').textContent = s.pengawas2;
-            document.getElementById('avatar-pengawas-2').textContent = getInitials(s.pengawas2);
-
-            document.getElementById('public-ketua').textContent = s.ketua;
-            document.getElementById('avatar-ketua').textContent = getInitials(s.ketua);
-            document.getElementById('public-sekretaris').textContent = s.sekretaris;
-            document.getElementById('avatar-sekretaris').textContent = getInitials(s.sekretaris);
-            document.getElementById('public-bendahara').textContent = s.bendahara;
-            document.getElementById('avatar-bendahara').textContent = getInitials(s.bendahara);
-
-            document.getElementById('public-kepala-tkit').textContent = s.kepalaTkit;
-            document.getElementById('avatar-kepala-tkit').textContent = getInitials(s.kepalaTkit);
-            document.getElementById('public-tkit-head-badge').textContent = s.kepalaTkit;
-
-            document.getElementById('public-kepala-tpq').textContent = s.kepalaTpq;
-            document.getElementById('avatar-kepala-tpq').textContent = getInitials(s.kepalaTpq);
-            document.getElementById('public-tpq-head-badge').textContent = s.kepalaTpq;
-
-            // Unit Pendidikan TKIT
-            document.getElementById('public-tkit-age').textContent = cmsData.tkit.age;
-            document.getElementById('public-tkit-desc').textContent = cmsData.tkit.desc;
-            document.getElementById('public-tkit-programs-list').innerHTML = (cmsData.tkit.programs || []).map(p => `<li>• ${escapeHtml(p)}</li>`).join('');
-            document.getElementById('public-tkit-schedule-list').innerHTML = (cmsData.tkit.schedule || []).map(sc => `<li>• ${escapeHtml(sc)}</li>`).join('');
-
-            // Unit Pendidikan TPQ
-            document.getElementById('public-tpq-age').textContent = cmsData.tpq.age;
-            document.getElementById('public-tpq-desc').textContent = cmsData.tpq.desc;
-            document.getElementById('public-tpq-programs-list').innerHTML = (cmsData.tpq.programs || []).map(p => `<li>• ${escapeHtml(p)}</li>`).join('');
-            document.getElementById('public-tpq-schedule-list').innerHTML = (cmsData.tpq.schedule || []).map(sc => `<li>• ${escapeHtml(sc)}</li>`).join('');
-
-            // Sosial & Kontak
-            document.getElementById('public-sosial-intro').textContent = cmsData.sosial.intro;
-            document.getElementById('public-sosial-1-title').textContent = cmsData.sosial.card1Title;
-            document.getElementById('public-sosial-1-desc').textContent = cmsData.sosial.card1Desc;
-            document.getElementById('public-sosial-2-title').textContent = cmsData.sosial.card2Title;
-            document.getElementById('public-sosial-2-desc').textContent = cmsData.sosial.card2Desc;
-            document.getElementById('public-sosial-3-title').textContent = cmsData.sosial.card3Title;
-            document.getElementById('public-sosial-3-desc').textContent = cmsData.sosial.card3Desc;
-            document.getElementById('public-sosial-4-title').textContent = cmsData.sosial.card4Title;
-            document.getElementById('public-sosial-4-desc').textContent = cmsData.sosial.card4Desc;
-
-            document.getElementById('public-kontak-lokasi-judul').textContent = cmsData.kontak.lokasiJudul;
-            document.getElementById('public-kontak-alamat').textContent = cmsData.kontak.alamat;
-            document.getElementById('public-kontak-telepon').textContent = cmsData.kontak.telepon;
-            document.getElementById('public-kontak-email').textContent = cmsData.kontak.email;
-            document.getElementById('public-kontak-jam').textContent = cmsData.kontak.jam;
-
-            document.getElementById('hero-card-location-title').textContent = cmsData.kontak.lokasiJudul;
-            document.getElementById('public-hero-badge').textContent = `${cmsData.kontak.lokasiJudul}, ${cmsData.kontak.alamat}`;
-
-            populateCmsAdminForms();
-        }
             const masjidInput = document.getElementById('cms-masjid-photo');
             const masjidPrev = document.getElementById('cms-masjid-preview');
             if (masjidInput && masjidPrev) {
                 masjidInput.value = cmsData.masjidPhoto || './masjid.jpg';
-                applySmartImageWithFallback(masjidPrev, masjidInput.value, 'masjid');
+                attachSmartImage(masjidPrev, masjidInput.value, 'masjid');
             }
 
             const tkitInput = document.getElementById('cms-tkit-photo');
             const tkitPrev = document.getElementById('cms-tkit-preview');
             if (tkitInput && tkitPrev) {
                 tkitInput.value = cmsData.tkitPhoto || './imanulhaq.jpg';
-                applySmartImageWithFallback(tkitPrev, tkitInput.value, 'tkit');
+                attachSmartImage(tkitPrev, tkitInput.value, 'imanulhaq');
             }
 
             document.getElementById('cms-yayasan-name').value = cmsData.yayasanName;
-            document.getElementById('cms-yayasan-tagline').value = cmsData.yayasanTagline;
-            document.getElementById('cms-hero-title').value = cmsData.heroTitle;
-            document.getElementById('cms-hero-desc').value = cmsData.heroDesc;
-            document.getElementById('cms-stat1-val').value = cmsData.stat1Val;
-            document.getElementById('cms-stat1-lbl').value = cmsData.stat1Lbl;
-            document.getElementById('cms-stat2-val').value = cmsData.stat2Val;
-            document.getElementById('cms-stat2-lbl').value = cmsData.stat2Lbl;
-            document.getElementById('cms-stat3-val').value = cmsData.stat3Val;
-            document.getElementById('cms-stat3-lbl').value = cmsData.stat3Lbl;
-            document.getElementById('cms-profil-sejarah').value = cmsData.profilSejarah;
-            document.getElementById('cms-profil-visi').value = cmsData.profilVisi;
-            document.getElementById('cms-profil-misi').value = (cmsData.profilMisi || []).join('\n');
-
-            // Form 2: Struktur
-            document.getElementById('cms-pendiri-1').value = cmsData.struktur.pendiri1;
-            document.getElementById('cms-pendiri-2').value = cmsData.struktur.pendiri2;
-            document.getElementById('cms-pengawas-1').value = cmsData.struktur.pengawas1;
-            document.getElementById('cms-pengawas-2').value = cmsData.struktur.pengawas2;
-            document.getElementById('cms-ketua').value = cmsData.struktur.ketua;
-            document.getElementById('cms-sekretaris').value = cmsData.struktur.sekretaris;
-            document.getElementById('cms-bendahara').value = cmsData.struktur.bendahara;
-            // Form 3: Pendidikan & Foto Area TKIT
-            const activeTkit = cmsData.tkitPhotoUrl || GITHUB_PHOTOS.tkit;
-            document.getElementById('cms-tkit-photo-url').value = activeTkit;
-            bindImageWithFallback(document.getElementById('cms-tkit-photo-preview'), activeTkit, SVG_ASSETS.tkit);
-
-            document.getElementById('cms-tkit-age').value = cmsData.tkit.age;
-            document.getElementById('cms-tkit-desc').value = cmsData.tkit.desc;
-            document.getElementById('cms-tkit-programs').value = (cmsData.tkit.programs || []).join('\n');
-            document.getElementById('cms-tkit-schedule').value = (cmsData.tkit.schedule || []).join('\n');
-
-            document.getElementById('cms-tpq-age').value = cmsData.tpq.age;
-            document.getElementById('cms-tpq-desc').value = cmsData.tpq.desc;
-            document.getElementById('cms-tpq-programs').value = (cmsData.tpq.programs || []).join('\n');
-            document.getElementById('cms-tpq-schedule').value = (cmsData.tpq.schedule || []).join('\n');
-
-            // Form 4: Sosial & Kontak
-            document.getElementById('cms-sosial-intro').value = cmsData.sosial.intro;
-            document.getElementById('cms-sosial-1-title').value = cmsData.sosial.card1Title;
-            document.getElementById('cms-sosial-1-desc').value = cmsData.sosial.card1Desc;
-            document.getElementById('cms-sosial-2-title').value = cmsData.sosial.card2Title;
-            document.getElementById('cms-sosial-2-desc').value = cmsData.sosial.card2Desc;
-            document.getElementById('cms-sosial-3-title').value = cmsData.sosial.card3Title;
-            document.getElementById('cms-sosial-3-desc').value = cmsData.sosial.card3Desc;
-            document.getElementById('cms-sosial-4-title').value = cmsData.sosial.card4Title;
-            document.getElementById('cms-sosial-4-desc').value = cmsData.sosial.card4Desc;
-
-            document.getElementById('cms-kontak-lokasi-judul').value = cmsData.kontak.lokasiJudul;
-            document.getElementById('cms-kontak-alamat').value = cmsData.kontak.alamat;
-            document.getElementById('cms-kontak-telepon').value = cmsData.kontak.telepon;
-            document.getElementById('cms-kontak-email').value = cmsData.kontak.email;
-            document.getElementById('cms-kontak-jam').value = cmsData.kontak.jam;
-        }
-
-        // Handler Unggah & Reset Logo di Panel Admin CMS
-        function handleCmsLogoUpload(event) {
-            const file = event.target.files[0];
-            if (!file) return;
-
-            const reader = new FileReader();
-            reader.onload = function(e) {
-                const img = new Image();
-                img.onload = function() {
-                    const canvas = document.createElement('canvas');
-                    const maxSize = 400;
-                    const scale = Math.min(1, maxSize / Math.max(img.width, img.height));
-                    canvas.width = img.width * scale;
-                    canvas.height = img.height * scale;
-
-                    const ctx = canvas.getContext('2d');
-                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-
-                    cmsData.logoUrl = canvas.toDataURL('image/png');
-                    saveCmsToStorage();
-                    applyCmsToPublicSite();
-                    showToast('Logo Yayasan berhasil diperbarui di seluruh halaman!', 'success');
-                };
-                img.src = e.target.result;
-            };
-            reader.readAsDataURL(file);
-        }
-
+// ... existing code ... -->
         function resetCmsLogoToOfficial() {
-            cmsData.logoUrl = OFFICIAL_LOGO_DATA_URI;
+            cmsData.logoUrl = './logoimanulhaq.png';
             saveCmsToStorage();
             applyCmsToPublicSite();
-            showToast('Logo dikembalikan ke Logo Resmi Yayasan Imanul Haq (٢٠٠٣).', 'info');
-        }
-
-        // Handler Foto Masjid & Area TKIT di Panel Admin CMS
-        function previewCmsPhoto(type) {
-            if (type === 'masjid') {
-                const val = document.getElementById('cms-masjid-url').value.trim() || GITHUB_PHOTOS.masjid;
-                bindImageWithFallback(document.getElementById('cms-masjid-preview'), val, SVG_ASSETS.masjid);
-            } else if (type === 'tkit') {
-                const val = document.getElementById('cms-tkit-photo-url').value.trim() || GITHUB_PHOTOS.tkit;
-                bindImageWithFallback(document.getElementById('cms-tkit-photo-preview'), val, SVG_ASSETS.tkit);
-            }
-        }
-
-        function handleCmsPhotoUpload(event, type) {
-            const file = event.target.files[0];
-            if (!file) return;
-            const reader = new FileReader();
-            reader.onload = function(e) {
-                const img = new Image();
-                img.onload = function() {
-                    const canvas = document.createElement('canvas');
-                    const maxWidth = 1000;
-                    const scale = Math.min(1, maxWidth / img.width);
-                    canvas.width = img.width * scale;
-                    canvas.height = img.height * scale;
-                    const ctx = canvas.getContext('2d');
-                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-                    const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
-
-                    if (type === 'masjid') {
-                        cmsData.masjidPhotoUrl = dataUrl;
-                        document.getElementById('cms-masjid-url').value = dataUrl;
-                        bindImageWithFallback(document.getElementById('cms-masjid-preview'), dataUrl, SVG_ASSETS.masjid);
-                    } else if (type === 'tkit') {
-                        cmsData.tkitPhotoUrl = dataUrl;
-                        document.getElementById('cms-tkit-photo-url').value = dataUrl;
-                        bindImageWithFallback(document.getElementById('cms-tkit-photo-preview'), dataUrl, SVG_ASSETS.tkit);
-                    }
-                    saveCmsToStorage();
-                    applyCmsToPublicSite();
-                    showToast('Foto berhasil diperbarui di halaman publik!', 'success');
-                };
-                img.src = e.target.result;
-            };
-            reader.readAsDataURL(file);
-        }
-
-        function resetCmsPhotoDefault(type) {
-            if (type === 'masjid') {
-                cmsData.masjidPhotoUrl = GITHUB_PHOTOS.masjid;
-                document.getElementById('cms-masjid-url').value = GITHUB_PHOTOS.masjid;
-                bindImageWithFallback(document.getElementById('cms-masjid-preview'), GITHUB_PHOTOS.masjid, SVG_ASSETS.masjid);
-            } else if (type === 'tkit') {
-                cmsData.tkitPhotoUrl = GITHUB_PHOTOS.tkit;
-                document.getElementById('cms-tkit-photo-url').value = GITHUB_PHOTOS.tkit;
-                bindImageWithFallback(document.getElementById('cms-tkit-photo-preview'), GITHUB_PHOTOS.tkit, SVG_ASSETS.tkit);
-            }
-            saveCmsToStorage();
-            applyCmsToPublicSite();
-            showToast('Foto dikembalikan ke aset repository GitHub bawaan.', 'info');
+            showToast('Logo dikembalikan ke logoimanulhaq.png.', 'info');
         }
 
         // Handler Simpan Form CMS
@@ -2351,279 +2021,14 @@
             cmsData.masjidPhoto = document.getElementById('cms-masjid-photo').value.trim() || './masjid.jpg';
             cmsData.tkitPhoto = document.getElementById('cms-tkit-photo').value.trim() || './imanulhaq.jpg';
             cmsData.yayasanName = document.getElementById('cms-yayasan-name').value.trim();
-            cmsData.yayasanTagline = document.getElementById('cms-yayasan-tagline').value.trim();
-            cmsData.heroTitle = document.getElementById('cms-hero-title').value.trim();
-            cmsData.heroDesc = document.getElementById('cms-hero-desc').value.trim();
-            cmsData.stat1Val = document.getElementById('cms-stat1-val').value.trim();
-            cmsData.stat1Lbl = document.getElementById('cms-stat1-lbl').value.trim();
-            cmsData.stat2Val = document.getElementById('cms-stat2-val').value.trim();
-            cmsData.stat2Lbl = document.getElementById('cms-stat2-lbl').value.trim();
-            cmsData.stat3Val = document.getElementById('cms-stat3-val').value.trim();
-            cmsData.stat3Lbl = document.getElementById('cms-stat3-lbl').value.trim();
-            cmsData.profilSejarah = document.getElementById('cms-profil-sejarah').value.trim();
-            cmsData.profilVisi = document.getElementById('cms-profil-visi').value.trim();
-            cmsData.profilMisi = document.getElementById('cms-profil-misi').value.split('\n').map(s => s.trim()).filter(Boolean);
-
-            saveCmsToStorage();
-            applyCmsToPublicSite();
-            showToast('Profil & Visi Misi Yayasan berhasil diperbarui!', 'success');
-        }
-
-        function saveCmsStruktur(e) {
-            e.preventDefault();
-            cmsData.struktur.pendiri1 = document.getElementById('cms-pendiri-1').value.trim();
-            cmsData.struktur.pendiri2 = document.getElementById('cms-pendiri-2').value.trim();
-            cmsData.struktur.pengawas1 = document.getElementById('cms-pengawas-1').value.trim();
-            cmsData.struktur.pengawas2 = document.getElementById('cms-pengawas-2').value.trim();
-            cmsData.struktur.ketua = document.getElementById('cms-ketua').value.trim();
-            cmsData.struktur.sekretaris = document.getElementById('cms-sekretaris').value.trim();
-            cmsData.struktur.bendahara = document.getElementById('cms-bendahara').value.trim();
-            cmsData.struktur.kepalaTkit = document.getElementById('cms-kepala-tkit').value.trim();
-            cmsData.struktur.kepalaTpq = document.getElementById('cms-kepala-tpq').value.trim();
-
-            saveCmsToStorage();
-            applyCmsToPublicSite();
-            showToast('Struktur Organisasi Yayasan berhasil diperbarui!', 'success');
-        }
-
-        function saveCmsPendidikan(e) {
-            e.preventDefault();
-            cmsData.tkitPhotoUrl = document.getElementById('cms-tkit-photo-url').value.trim() || GITHUB_PHOTOS.tkit;
-            cmsData.tkit.age = document.getElementById('cms-tkit-age').value.trim();
-            cmsData.tkit.desc = document.getElementById('cms-tkit-desc').value.trim();
-            cmsData.tkit.programs = document.getElementById('cms-tkit-programs').value.split('\n').map(s => s.trim()).filter(Boolean);
-            cmsData.tkit.schedule = document.getElementById('cms-tkit-schedule').value.split('\n').map(s => s.trim()).filter(Boolean);
-
-            cmsData.tpq.age = document.getElementById('cms-tpq-age').value.trim();
-            cmsData.tpq.desc = document.getElementById('cms-tpq-desc').value.trim();
-            cmsData.tpq.programs = document.getElementById('cms-tpq-programs').value.split('\n').map(s => s.trim()).filter(Boolean);
-            cmsData.tpq.schedule = document.getElementById('cms-tpq-schedule').value.split('\n').map(s => s.trim()).filter(Boolean);
-
-            saveCmsToStorage();
-            applyCmsToPublicSite();
-            showToast('Informasi Unit Pendidikan TKIT & TPQ berhasil diperbarui!', 'success');
-        }
-
-        function saveCmsSosial(e) {
-            e.preventDefault();
-            cmsData.sosial.intro = document.getElementById('cms-sosial-intro').value.trim();
-            cmsData.sosial.card1Title = document.getElementById('cms-sosial-1-title').value.trim();
-            cmsData.sosial.card1Desc = document.getElementById('cms-sosial-1-desc').value.trim();
-            cmsData.sosial.card2Title = document.getElementById('cms-sosial-2-title').value.trim();
-            cmsData.sosial.card2Desc = document.getElementById('cms-sosial-2-desc').value.trim();
-            cmsData.sosial.card3Title = document.getElementById('cms-sosial-3-title').value.trim();
-            cmsData.sosial.card3Desc = document.getElementById('cms-sosial-3-desc').value.trim();
-            cmsData.sosial.card4Title = document.getElementById('cms-sosial-4-title').value.trim();
-            cmsData.sosial.card4Desc = document.getElementById('cms-sosial-4-desc').value.trim();
-
-            cmsData.kontak.lokasiJudul = document.getElementById('cms-kontak-lokasi-judul').value.trim();
-            cmsData.kontak.alamat = document.getElementById('cms-kontak-alamat').value.trim();
-            cmsData.kontak.telepon = document.getElementById('cms-kontak-telepon').value.trim();
-            cmsData.kontak.email = document.getElementById('cms-kontak-email').value.trim();
-            cmsData.kontak.jam = document.getElementById('cms-kontak-jam').value.trim();
-
-            saveCmsToStorage();
-            applyCmsToPublicSite();
-            showToast('Program Sosial & Kontak Alamat berhasil diperbarui!', 'success');
-        }
-
-        // --- 7. NAVIGASI ADMIN (MENU BERITA VS MENU KONTEN CMS) ---
-        function switchAdminMainMenu(menu) {
-            const btnBerita = document.getElementById('admin-main-tab-berita');
-            const btnKonten = document.getElementById('admin-main-tab-konten');
-            const secBerita = document.getElementById('admin-section-berita');
-            const secKonten = document.getElementById('admin-section-konten');
-
-            if (menu === 'berita') {
-                btnBerita.className = 'flex items-center gap-4 p-4 rounded-2xl bg-emerald-800 border-2 border-terracotta-500 text-left transition-all shadow-lg';
-                btnKonten.className = 'flex items-center gap-4 p-4 rounded-2xl bg-slate-800/80 border-2 border-slate-700 hover:border-slate-600 text-left transition-all';
-                secBerita.classList.remove('hidden');
-                secKonten.classList.add('hidden');
-            } else {
-                btnKonten.className = 'flex items-center gap-4 p-4 rounded-2xl bg-emerald-800 border-2 border-terracotta-500 text-left transition-all shadow-lg';
-                btnBerita.className = 'flex items-center gap-4 p-4 rounded-2xl bg-slate-800/80 border-2 border-slate-700 hover:border-slate-600 text-left transition-all';
-                secKonten.classList.remove('hidden');
-                secBerita.classList.add('hidden');
-                populateCmsAdminForms();
-            }
-        }
-
-        function switchCmsSubTab(tab) {
-            const tabs = ['profil', 'struktur', 'pendidikan', 'sosial'];
-            tabs.forEach(t => {
-                const btn = document.getElementById('cms-subtab-' + t);
-                const form = document.getElementById('cms-form-' + t);
-                if (t === tab) {
-                    btn.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-700 text-white shadow transition-all';
-                    form.classList.remove('hidden');
-                } else {
-                    btn.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-300 hover:bg-slate-700 transition-all';
-                    form.classList.add('hidden');
-                }
-            });
-        }
-
-        function scrollToPublicSite() {
-            document.getElementById('beranda').scrollIntoView({ behavior: 'smooth' });
-        }
-
-        // --- 8. NAVIGASI DROPDOWN, ACCORDION MOBILE & UNIT PENDIDIKAN ---
-        function toggleMobileMenu() {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
-        }
-
-        function closeMobileMenu() {
-            document.getElementById('mobile-menu').classList.add('hidden');
-        }
-
-        function toggleMobileAccordion(name) {
-            const el = document.getElementById('accordion-mobile-' + name);
-            const chev = document.getElementById('chevron-mobile-' + name);
-            el.classList.toggle('hidden');
-            if (chev) chev.classList.toggle('rotate-180');
-        }
-
-        function closeAllDesktopMenus() {
-            ['tentang', 'pendidikan'].forEach(name => {
-                const menu = document.getElementById('menu-desktop-' + name);
-                const chev = document.getElementById('chevron-desktop-' + name);
-                if (menu) menu.classList.add('invisible', 'opacity-0', 'translate-y-2');
-                if (chev) chev.classList.remove('rotate-180');
-            });
-        }
-
-        function toggleDesktopMenu(name, event) {
-            if (event) event.stopPropagation();
-            const targetMenu = document.getElementById('menu-desktop-' + name);
-            const targetChev = document.getElementById('chevron-desktop-' + name);
-            const isClosed = targetMenu.classList.contains('invisible');
-
-            closeAllDesktopMenus();
-            if (isClosed) {
-                targetMenu.classList.remove('invisible', 'opacity-0', 'translate-y-2');
-                if (targetChev) targetChev.classList.add('rotate-180');
-            }
-        }
-
-        document.addEventListener('click', (e) => {
-            const dTentang = document.getElementById('desktop-tentang-dropdown');
-            const dPendidikan = document.getElementById('desktop-pendidikan-dropdown');
-            if ((dTentang && !dTentang.contains(e.target)) && (dPendidikan && !dPendidikan.contains(e.target))) {
-                closeAllDesktopMenus();
-            }
-        });
-
-        function selectEducationUnit(unit, shouldScroll) {
-            activeEduUnit = unit;
-            closeAllDesktopMenus();
-
-            const panelTkit = document.getElementById('unit-panel-tkit');
-            const panelTpq = document.getElementById('unit-panel-tpq');
-            const tabAll = document.getElementById('tab-unit-all');
-            const tabTkit = document.getElementById('tab-unit-tkit');
-            const tabTpq = document.getElementById('tab-unit-tpq');
-
-            tabAll.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-emerald-50 hover:text-emerald-800 transition-all';
-            tabTkit.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-terracotta-50 hover:text-terracotta-700 transition-all';
-            tabTpq.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 hover:bg-emerald-50 hover:text-emerald-800 transition-all';
-
-            if (unit === 'all') {
-                panelTkit.classList.remove('hidden');
-                panelTpq.classList.remove('hidden');
-                tabAll.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-800 text-white shadow-sm transition-all';
-            } else if (unit === 'tkit') {
-                panelTkit.classList.remove('hidden');
-                panelTpq.classList.add('hidden');
-                tabTkit.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-terracotta-500 text-white shadow-sm transition-all';
-            } else if (unit === 'tpq') {
-                panelTkit.classList.add('hidden');
-                panelTpq.classList.remove('hidden');
-                tabTpq.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-800 text-white shadow-sm transition-all';
-            }
-
-            if (shouldScroll) {
-                const target = document.getElementById('pendidikan');
-                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
-        }
-
-        // --- 9. MANAJEMEN BERITA & PORTAL PUBLIK ---
-        function loadNewsFromStorage() {
-            try {
-                const saved = localStorage.getItem(NEWS_STORAGE_KEY);
-                articles = saved ? JSON.parse(saved) : [...DEFAULT_NEWS];
-                if (!saved) saveNewsToStorage();
-            } catch (e) {
-                articles = [...DEFAULT_NEWS];
-            }
-        }
-
-        function saveNewsToStorage() {
-            try {
-                localStorage.setItem(NEWS_STORAGE_KEY, JSON.stringify(articles));
-            } catch (e) {
-                showToast('Penyimpanan penuh. Gunakan gambar berukuran lebih kecil.', 'error');
-            }
-        }
-
-        function formatIndonesianDate(dateStr) {
-            if (!dateStr) return '-';
-            const months = [
-                'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
-                'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
-            ];
-            const parts = dateStr.split('-');
-            if (parts.length !== 3) return dateStr;
-            return `${parseInt(parts[2], 10)} ${months[parseInt(parts[1], 10) - 1]} ${parts[0]}`;
-        }
-
-        function getCategoryBadgeClass(cat) {
-            switch (cat) {
-                case 'Pendidikan TKIT': return 'bg-terracotta-500 text-white';
-                case 'Pendidikan TPQ': return 'bg-emerald-800 text-white';
-                case 'Sosial Kemasyarakatan': return 'bg-teal-700 text-white';
-                default: return 'bg-slate-800 text-terracotta-200';
-            }
-        }
-
-        function filterNews(category) {
-            activeCategory = category;
-            document.querySelectorAll('.cat-btn').forEach(btn => {
-                if (btn.dataset.cat === category) {
-                    btn.className = 'cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-800 text-white shadow-sm transition-all';
-                } else {
-                    btn.className = 'cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-emerald-700 hover:text-emerald-800 transition-all';
-                }
-            });
-            renderPublicNews();
-        }
-
-        function renderPublicNews() {
-            const grid = document.getElementById('news-grid');
-            const emptyState = document.getElementById('news-empty-state');
-            const searchQuery = (document.getElementById('public-news-search')?.value || '').toLowerCase().trim();
-
-            const sorted = [...articles].sort((a, b) => new Date(b.date) - new Date(a.date));
-            const filtered = sorted.filter(item => {
-                const matchCat = activeCategory === 'Semua' || item.category === activeCategory;
-                const matchQuery = !searchQuery ||
-                    item.title.toLowerCase().includes(searchQuery) ||
-                    item.summary.toLowerCase().includes(searchQuery) ||
-                    item.author.toLowerCase().includes(searchQuery);
-                return matchCat && matchQuery;
-            });
-
-            if (filtered.length === 0) {
-                grid.innerHTML = '';
-                emptyState.classList.remove('hidden');
-                return;
-            }
-
+// ... existing code ... -->
             emptyState.classList.add('hidden');
-            grid.innerHTML = filtered.map(item => `
+            grid.innerHTML = filtered.map(item => {
+                const fallbackType = (item.image && item.image.includes('imanulhaq.jpg')) ? 'imanulhaq' : 'masjid';
+                return `
                 <article class="bg-white rounded-3xl overflow-hidden border border-emerald-900/10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
                     <div class="relative h-52 bg-emerald-950 overflow-hidden">
-                        <img src="${resolveNewsImageSrc(item.image)}" alt="${escapeHtml(item.title)}" onerror="this.onerror=null; this.src='${getNewsFallbackSvg(item)}'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img src="${item.image || './masjid.jpg'}" alt="${escapeHtml(item.title)}" data-fallback-step="0" onerror="handleSmartImgError(this, '${fallbackType}')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                         <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-xl text-[11px] font-extrabold shadow ${getCategoryBadgeClass(item.category)}">
                             ${escapeHtml(item.category)}
                         </span>
@@ -2670,126 +2075,17 @@
             const article = articles.find(a => a.id === id);
             if (!article) return;
 
-            const modalImg = document.getElementById('modal-news-img');
-            modalImg.onerror = function() {
-                this.onerror = null;
-                this.src = getNewsFallbackSvg(article);
-            };
-            modalImg.src = resolveNewsImageSrc(article.image);
+            const fallbackType = (article.image && article.image.includes('imanulhaq.jpg')) ? 'imanulhaq' : 'masjid';
+            attachSmartImage(document.getElementById('modal-news-img'), article.image || './masjid.jpg', fallbackType);
             document.getElementById('modal-news-cat').textContent = article.category;
-            document.getElementById('modal-news-date').textContent = formatIndonesianDate(article.date);
-            document.getElementById('modal-news-author').textContent = article.author;
-            document.getElementById('modal-news-title').textContent = article.title;
-            document.getElementById('modal-news-content').textContent = article.content;
-
-            document.getElementById('read-news-modal').classList.remove('hidden');
-            document.body.classList.add('overflow-hidden');
-            if (window.lucide) lucide.createIcons();
-        }
-
-        function closeReadModal() {
-            document.getElementById('read-news-modal').classList.add('hidden');
-            document.body.classList.remove('overflow-hidden');
-        }
-
-        // --- 10. AUTENTIKASI ADMIN ---
-        function checkAdminSession() {
-            isAdminLoggedIn = sessionStorage.getItem('imanulhaq_admin_auth') === 'true';
-            updateAdminUI();
-        }
-
-        function handleAdminNavClick() {
-            if (isAdminLoggedIn) {
-                const panel = document.getElementById('admin-panel');
-                panel.classList.remove('hidden');
-                panel.scrollIntoView({ behavior: 'smooth' });
-            } else {
-                openLoginModal();
-            }
-        }
-
-        function openLoginModal() {
-            document.getElementById('login-error').classList.add('hidden');
-            document.getElementById('login-form').reset();
-            document.getElementById('login-modal').classList.remove('hidden');
-        }
-
-        function closeLoginModal() {
-            document.getElementById('login-modal').classList.add('hidden');
-        }
-
-        function submitLogin(e) {
-            e.preventDefault();
-            const user = document.getElementById('login-username').value.trim();
-            const pass = document.getElementById('login-password').value.trim();
-
-            if (user === 'admin' && pass === 'imanulhaq2026') {
-                isAdminLoggedIn = true;
-                sessionStorage.setItem('imanulhaq_admin_auth', 'true');
-                closeLoginModal();
-                updateAdminUI();
-                showToast('Selamat datang di Dashboard Admin Yayasan Imanulhaq!', 'success');
-                document.getElementById('admin-panel').scrollIntoView({ behavior: 'smooth' });
-            } else {
-                document.getElementById('login-error').classList.remove('hidden');
-            }
-        }
-
-        function logoutAdmin() {
-            isAdminLoggedIn = false;
-            sessionStorage.removeItem('imanulhaq_admin_auth');
-            updateAdminUI();
-            showToast('Anda telah keluar dari sesi Admin.', 'info');
-        }
-
-        function updateAdminUI() {
-            const panel = document.getElementById('admin-panel');
-            const navText = document.getElementById('admin-nav-text');
-            const navBtn = document.getElementById('btn-admin-nav');
-
-            if (isAdminLoggedIn) {
-                panel.classList.remove('hidden');
-                navText.textContent = 'Dashboard Admin';
-                navBtn.className = 'inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-emerald-800 text-terracotta-200 border border-emerald-700 hover:bg-emerald-700 transition-all shadow-sm';
-            } else {
-                panel.classList.add('hidden');
-                navText.textContent = 'Akses Admin';
-                navBtn.className = 'inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-terracotta-50 text-terracotta-700 border border-terracotta-200 hover:bg-terracotta-500 hover:text-white hover:border-terracotta-500 transition-all shadow-sm';
-            }
-        }
-
-        // --- 11. ADMIN CRUD BERITA ---
-        function renderAdminTable() {
-            const tbody = document.getElementById('admin-news-table-body');
-            const countEl = document.getElementById('admin-news-count');
-            const query = (document.getElementById('admin-news-search')?.value || '').toLowerCase().trim();
-
-            const sorted = [...articles].sort((a, b) => new Date(b.date) - new Date(a.date));
-            const filtered = sorted.filter(item =>
-                !query ||
-                item.title.toLowerCase().includes(query) ||
-                item.category.toLowerCase().includes(query) ||
-                item.author.toLowerCase().includes(query)
-            );
-
-            countEl.textContent = articles.length;
-
-            if (filtered.length === 0) {
-                tbody.innerHTML = `
-                    <tr>
-                        <td colspan="5" class="py-8 text-center text-slate-400">
-                            Belum ada data berita yang sesuai. Klik tombol "Tambah Berita Baru" untuk mempublikasikan informasi.
-                        </td>
-                    </tr>
-                `;
-                return;
+// ... existing code ... -->
             tbody.innerHTML = filtered.map(item => {
-                const fallbackSvg = SVG_ASSETS[item.fallbackType] || SVG_ASSETS.masjid;
-            tbody.innerHTML = filtered.map(item => `
+                const fallbackType = (item.image && item.image.includes('imanulhaq.jpg')) ? 'imanulhaq' : 'masjid';
+                return `
                 <tr class="hover:bg-slate-800/60 transition-colors">
                     <td class="py-3.5 px-4">
                         <div class="flex items-center gap-3">
-                            <img src="${resolveNewsImageSrc(item.image)}" alt="Thumb" onerror="this.onerror=null; this.src='${getNewsFallbackSvg(item)}'" class="w-12 h-12 rounded-xl object-cover shrink-0 border border-slate-700 bg-emerald-950">
+                            <img src="${item.image || './masjid.jpg'}" alt="Thumb" data-fallback-step="0" onerror="handleSmartImgError(this, '${fallbackType}')" class="w-12 h-12 rounded-xl object-cover shrink-0 border border-slate-700 bg-emerald-950">
                             <div>
                                 <p class="font-bold text-white line-clamp-1 max-w-xs sm:max-w-md">${escapeHtml(item.title)}</p>
                                 <p class="text-xs text-slate-400 line-clamp-1 max-w-xs sm:max-w-md mt-0.5">${escapeHtml(item.summary)}</p>
@@ -2823,241 +2119,42 @@
 
             if (window.lucide) lucide.createIcons();
         }
-
-        function openNewsFormModal(editId = null) {
-            const form = document.getElementById('news-crud-form');
-            form.reset();
-            currentUploadedImageBase64 = '';
-
-            const titleHeading = document.getElementById('news-form-title');
-            const previewImg = document.getElementById('news-image-preview');
-
-            if (editId) {
-                const item = articles.find(a => a.id === editId);
-                if (!item) return;
-
-                titleHeading.textContent = 'Edit Berita Kegiatan';
-                document.getElementById('news-id').value = item.id;
-                document.getElementById('news-title-input').value = item.title;
-                document.getElementById('news-category-input').value = item.category;
-                document.getElementById('news-date-input').value = item.date;
-                document.getElementById('news-author-input').value = item.author;
-                document.getElementById('news-summary-input').value = item.summary;
-                document.getElementById('news-content-input').value = item.content;
-
+// ... existing code ... -->
                 if (item.image && item.image.startsWith('data:image')) {
                     currentUploadedImageBase64 = item.image;
                     document.getElementById('news-url-input').value = '';
-                    previewImg.src = item.image;
                 } else {
                     document.getElementById('news-url-input').value = item.image || '';
-                    previewImg.onerror = function() { this.onerror = null; this.src = getNewsFallbackSvg(item); };
-                    previewImg.src = resolveNewsImageSrc(item.image);
                 }
+                const fallbackType = (item.image && item.image.includes('imanulhaq.jpg')) ? 'imanulhaq' : 'masjid';
+                attachSmartImage(previewImg, item.image || './masjid.jpg', fallbackType);
             } else {
                 titleHeading.textContent = 'Tambah Berita Kegiatan Baru';
                 document.getElementById('news-id').value = '';
                 document.getElementById('news-date-input').value = new Date().toISOString().split('T')[0];
                 document.getElementById('news-author-input').value = 'Humas Yayasan Imanulhaq';
-                previewImg.src = SVG_ASSETS.masjid;
+                attachSmartImage(previewImg, './masjid.jpg', 'masjid');
             }
 
             document.getElementById('news-form-modal').classList.remove('hidden');
             document.body.classList.add('overflow-hidden');
         }
 
-        function applyNewsPresetPhoto(preset) {
+        function setNewsPresetPhoto(path) {
             currentUploadedImageBase64 = '';
-            const urlInput = document.getElementById('news-url-input');
-            const previewImg = document.getElementById('news-image-preview');
-            if (preset === 'masjid') {
-                urlInput.value = './masjid.jpg';
-                applySmartImageWithFallback(previewImg, './masjid.jpg', 'masjid');
-            } else {
-                urlInput.value = './imanulhaq.jpg';
-                applySmartImageWithFallback(previewImg, './imanulhaq.jpg', 'tkit');
-            }
+            document.getElementById('news-url-input').value = path;
+            const fallbackType = path.includes('imanulhaq.jpg') ? 'imanulhaq' : 'masjid';
+            attachSmartImage(document.getElementById('news-image-preview'), path, fallbackType);
         }
-
-        function closeNewsFormModal() {
-            document.getElementById('news-form-modal').classList.add('hidden');
-            document.body.classList.remove('overflow-hidden');
-        }
-
-        function handleImageUpload(event) {
-            const file = event.target.files[0];
-            if (!file) return;
-
-            const reader = new FileReader();
-            reader.onload = function(e) {
-                const img = new Image();
-                img.onload = function() {
-                    const canvas = document.createElement('canvas');
-                    const maxWidth = 900;
-                    const scale = Math.min(1, maxWidth / img.width);
-                    canvas.width = img.width * scale;
-                    canvas.height = img.height * scale;
-
-                    const ctx = canvas.getContext('2d');
-                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-
-                    currentUploadedImageBase64 = canvas.toDataURL('image/jpeg', 0.82);
-                    document.getElementById('news-image-preview').src = currentUploadedImageBase64;
-                    document.getElementById('news-url-input').value = '';
-                };
-                img.src = e.target.result;
-            };
-            reader.readAsDataURL(file);
-        }
-
+// ... existing code ... -->
         function handleImageUrlInput(event) {
             const url = event.target.value.trim();
-            const previewImg = document.getElementById('news-image-preview');
             if (url) {
                 currentUploadedImageBase64 = '';
-                previewImg.onerror = function() { this.onerror = null; this.src = SVG_ASSETS.masjid; };
-                previewImg.src = resolveNewsImageSrc(url);
+                const fallbackType = url.includes('imanulhaq.jpg') ? 'imanulhaq' : 'masjid';
+                attachSmartImage(document.getElementById('news-image-preview'), url, fallbackType);
             } else {
-                previewImg.src = SVG_ASSETS.masjid;
+                attachSmartImage(document.getElementById('news-image-preview'), './masjid.jpg', 'masjid');
             }
         }
-
-        function setNewsPresetPhoto(photoPath) {
-            currentUploadedImageBase64 = '';
-            document.getElementById('news-url-input').value = photoPath;
-            const fallback = photoPath === GITHUB_PHOTOS.tkit ? SVG_ASSETS.tkit : SVG_ASSETS.masjid;
-            bindImageWithFallback(document.getElementById('news-image-preview'), photoPath, fallback);
-        }
-
-        function saveNewsArticle(e) {
-            e.preventDefault();
-
-            const id = document.getElementById('news-id').value;
-            const title = document.getElementById('news-title-input').value.trim();
-            const category = document.getElementById('news-category-input').value;
-            const date = document.getElementById('news-date-input').value;
-            const author = document.getElementById('news-author-input').value.trim();
-            const summary = document.getElementById('news-summary-input').value.trim();
-            const content = document.getElementById('news-content-input').value.trim();
-            const urlInput = document.getElementById('news-url-input').value.trim();
-
-            let defaultCategoryImage = GITHUB_PHOTOS.masjid;
-            let fallbackType = 'masjid';
-            if (category === 'Pendidikan TKIT') {
-                defaultCategoryImage = GITHUB_PHOTOS.tkit;
-                fallbackType = 'tkit';
-            } else if (category === 'Pendidikan TPQ') {
-                defaultCategoryImage = SVG_ASSETS.tpq;
-                fallbackType = 'tpq';
-            } else if (category === 'Sosial Kemasyarakatan') {
-                defaultCategoryImage = SVG_ASSETS.sosial;
-                fallbackType = 'sosial';
-            }
-
-            const finalImage = currentUploadedImageBase64 || urlInput || defaultCategoryImage;
-
-            if (id) {
-                const idx = articles.findIndex(a => a.id === id);
-                if (idx !== -1) {
-                    articles[idx] = { ...articles[idx], title, category, date, author, summary, content, image: finalImage, fallbackType };
-                }
-                showToast('Berita berhasil diperbarui!', 'success');
-            } else {
-                const newArticle = {
-                    id: 'news-' + Date.now(),
-                    title,
-                    category,
-                    date,
-                    author,
-                    summary,
-                    content,
-                    image: finalImage,
-                    fallbackType
-                };
-                articles.unshift(newArticle);
-                showToast('Berita baru berhasil diterbitkan!', 'success');
-            }
-
-            saveNewsToStorage();
-            renderPublicNews();
-            renderAdminTable();
-            closeNewsFormModal();
-        }
-
-        // --- 12. KONFIRMASI HAPUS BERITA & RESET DATA DEFAULT ---
-        function confirmDeleteArticle(id) {
-            const modal = document.getElementById('confirm-modal');
-            document.getElementById('confirm-modal-title').textContent = 'Hapus Berita Ini?';
-            document.getElementById('confirm-modal-desc').textContent = 'Berita yang telah dihapus tidak dapat dikembalikan lagi.';
-            const btn = document.getElementById('confirm-modal-action-btn');
-            btn.textContent = 'Ya, Hapus';
-            btn.onclick = () => {
-                articles = articles.filter(a => a.id !== id);
-                saveNewsToStorage();
-                renderPublicNews();
-                renderAdminTable();
-                closeConfirmModal();
-                showToast('Berita berhasil dihapus.', 'info');
-            };
-            modal.classList.remove('hidden');
-        }
-
-        function confirmResetAllData() {
-            const modal = document.getElementById('confirm-modal');
-            document.getElementById('confirm-modal-title').textContent = 'Reset Semua Konten & Berita?';
-            document.getElementById('confirm-modal-desc').textContent = 'Seluruh konten profil, struktur organisasi, logo resmi, dan berita akan dikembalikan ke pengaturan awal.';
-            const btn = document.getElementById('confirm-modal-action-btn');
-            btn.textContent = 'Ya, Reset Default';
-            btn.onclick = () => {
-                cmsData = JSON.parse(JSON.stringify(DEFAULT_CMS_DATA));
-                saveCmsToStorage();
-                applyCmsToPublicSite();
-
-                articles = [...DEFAULT_NEWS];
-                saveNewsToStorage();
-                renderPublicNews();
-                renderAdminTable();
-
-                closeConfirmModal();
-                showToast('Seluruh konten website & berita berhasil dikembalikan ke data awal.', 'success');
-            };
-            modal.classList.remove('hidden');
-        }
-
-        function closeConfirmModal() {
-            document.getElementById('confirm-modal').classList.add('hidden');
-        }
-
-        // --- 13. HELPER & TOAST NOTIFICATION ---
-        function escapeHtml(str) {
-            if (!str) return '';
-            return str
-                .replace(/&/g, '&amp;')
-                .replace(/</g, '&lt;')
-                .replace(/>/g, '&gt;')
-                .replace(/"/g, '&quot;')
-                .replace(/'/g, '&#039;');
-        }
-
-        function showToast(message, type = 'success') {
-            const container = document.getElementById('toast-container');
-            const toast = document.createElement('div');
-            const bgColor = type === 'success' ? 'bg-emerald-900 border-emerald-600' :
-                            type === 'error' ? 'bg-rose-900 border-rose-600' : 'bg-slate-900 border-slate-700';
-
-            toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-2xl text-white text-xs sm:text-sm font-semibold shadow-2xl border ${bgColor} animate-modal max-w-sm`;
-            toast.innerHTML = `
-                <span class="w-2 h-2 rounded-full bg-amber-400 shrink-0"></span>
-                <span>${escapeHtml(message)}</span>
-            `;
-
-            container.appendChild(toast);
-            setTimeout(() => {
-                toast.style.opacity = '0';
-                toast.style.transition = 'opacity 0.3s ease';
-                setTimeout(() => toast.remove(), 300);
-            }, 3400);
-        }
-    </script>
-</body>
-</html>
+// ... existing code ... -->

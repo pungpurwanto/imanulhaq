@@ -396,18 +396,18 @@
                         <div class="space-y-2">
                             <label class="block text-xs font-extrabold uppercase tracking-wider text-emerald-400">Foto Utama Masjid Al-Muhajirin (Hero & Profil)</label>
                             <div class="flex items-center gap-3">
-                                <img id="cms-masjid-preview" src="./masjid.jpeg" alt="Preview Masjid Al-Muhajirin" class="w-20 h-14 rounded-xl object-cover border border-slate-700 shrink-0 bg-emerald-950">
-                                <input type="text" id="cms-masjid-photo" placeholder="https://pungpurwanto.github.io/imanulhaq/masjid.jpeg" class="w-full px-3.5 py-2 rounded-xl bg-slate-800 border border-slate-700 text-xs text-white">
+                                <img id="cms-masjid-preview" src="./masjid.jpg" alt="Preview Masjid Al-Muhajirin" class="w-20 h-14 rounded-xl object-cover border border-slate-700 shrink-0 bg-emerald-950">
+                                <input type="text" id="cms-masjid-photo" placeholder="./masjid.jpg" class="w-full px-3.5 py-2 rounded-xl bg-slate-800 border border-slate-700 text-xs text-white">
                             </div>
-                            <p class="text-[11px] text-slate-400">Default otomatis ke <code class="text-emerald-300">masjid.jpeg</code> (lokal & GitHub Pages).</p>
+                            <p class="text-[11px] text-slate-400">Default: <code class="text-emerald-300">./masjid.jpg</code> (otomatis terhubung ke GitHub Pages).</p>
                         </div>
                         <div class="space-y-2">
                             <label class="block text-xs font-extrabold uppercase tracking-wider text-terracotta-500">Foto Area Bermain & Belajar TKIT/TPQ</label>
                             <div class="flex items-center gap-3">
-                                <img id="cms-tkit-preview" src="./gambar%20imanulhaq.webp" alt="Preview Area TKIT Imanulhaq" class="w-20 h-14 rounded-xl object-cover border border-slate-700 shrink-0 bg-emerald-950">
-                                <input type="text" id="cms-tkit-photo" placeholder="https://pungpurwanto.github.io/imanulhaq/gambar%20imanulhaq.webp" class="w-full px-3.5 py-2 rounded-xl bg-slate-800 border border-slate-700 text-xs text-white">
+                                <img id="cms-tkit-preview" src="./imanulhaq.jpg" alt="Preview Area TKIT Imanulhaq" class="w-20 h-14 rounded-xl object-cover border border-slate-700 shrink-0 bg-emerald-950">
+                                <input type="text" id="cms-tkit-photo" placeholder="./imanulhaq.jpg" class="w-full px-3.5 py-2 rounded-xl bg-slate-800 border border-slate-700 text-xs text-white">
                             </div>
-                            <p class="text-[11px] text-slate-400">Default otomatis ke <code class="text-terracotta-300">gambar%20imanulhaq.webp</code> (lokal & GitHub Pages).</p>
+                            <p class="text-[11px] text-slate-400">Default: <code class="text-terracotta-300">./imanulhaq.jpg</code> (playground & ruang belajar ceria).</p>
                         </div>
                     </div>
 
@@ -685,32 +685,32 @@
                 <div class="lg:col-span-5">
                     <div class="relative">
                         <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-emerald-950 aspect-[4/3] relative group">
-                            <img id="hero-illustration-img" src="masjid.jpeg" alt="Komplek Masjid Al-Muhajirin Yayasan Imanulhaq Perum Telaga Murni" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <img id="hero-illustration-img" src="./masjid.jpg" alt="Gedung Masjid Al-Muhajirin Komplek Yayasan Imanulhaq" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                             <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/20 to-transparent"></div>
                             
                             <!-- Emblem Logo Resmi di Sudut Kanan Atas Kartu Hero -->
                             <div class="absolute top-4 right-4 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-white p-0.5 shadow-xl ring-4 ring-white/40 overflow-hidden">
                                 <img data-yayasan-logo src="" alt="Logo Resmi Yayasan Imanul Haq" class="w-full h-full object-contain">
                             </div>
+            <!-- Galeri Lingkungan & Sarana Nyata Yayasan Imanulhaq -->
+            <div class="mt-12 grid md:grid-cols-2 gap-6">
+                <div class="group relative rounded-3xl overflow-hidden shadow-lg border-2 border-emerald-900/10 bg-emerald-950 aspect-[16/9]">
+                    <img id="profil-masjid-showcase-img" src="./masjid.jpg" alt="Gedung Masjid Al-Muhajirin Perum Telaga Murni Blok E" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/20 to-transparent"></div>
+                    <div class="absolute bottom-5 left-5 right-5 text-white">
+                        <span class="inline-block px-3 py-1 rounded-lg bg-emerald-700 text-white text-[11px] font-extrabold uppercase tracking-wider mb-1.5">Pusat Ibadah & Dakwah</span>
+                        <h4 class="text-lg sm:text-xl font-extrabold">Gedung Masjid Al-Muhajirin</h4>
+                        <p class="text-xs text-emerald-100 mt-0.5">Pusat kegiatan TPQ Imanulhaq, majelis taklim, dan layanan sosial warga Perum Telaga Murni Blok E.</p>
+                    </div>
+                </div>
 
-                            <div class="absolute bottom-5 left-5 right-5 text-white">
-                                <span class="inline-block px-3 py-1 rounded-lg bg-terracotta-500 text-white text-xs font-extrabold mb-2 shadow">
-                                    Komplek Masjid Al-Muhajirin • Sejak 2003
-                                </span>
-                                <h3 id="hero-card-location-title" class="text-lg font-bold leading-snug">Komplek Masjid Al-Muhajirin</h3>
-                                <p id="hero-card-location-sub" class="text-xs text-emerald-100 mt-0.5">Perum Telaga Murni Blok E, Cikarang Barat</p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-center gap-3.5 bg-white p-4 rounded-2xl shadow-xl border border-emerald-100 mt-4 sm:mt-0 sm:absolute sm:-bottom-7 sm:-left-6 max-w-xs">
-                            <div class="w-14 h-14 rounded-full bg-white ring-2 ring-terracotta-500/40 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
-                                <img data-yayasan-logo src="" alt="Logo Yayasan Imanul Haq" class="w-full h-full object-contain">
-                            </div>
-                            <div>
-                                <p class="text-xs font-extrabold text-emerald-900">Yayasan Imanul Haq (٢٠٠٣)</p>
-                                <p class="text-[11px] text-slate-500 mt-0.5">Penerimaan peserta didik baru TKIT & santri TPQ Imanulhaq dibuka.</p>
-                            </div>
-                        </div>
+                <div class="group relative rounded-3xl overflow-hidden shadow-lg border-2 border-terracotta-500/20 bg-emerald-950 aspect-[16/9]">
+                    <img id="profil-tkit-showcase-img" src="./imanulhaq.jpg" alt="Area Bermain & Belajar TKIT Imanulhaq" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/20 to-transparent"></div>
+                    <div class="absolute bottom-5 left-5 right-5 text-white">
+                        <span class="inline-block px-3 py-1 rounded-lg bg-terracotta-500 text-white text-[11px] font-extrabold uppercase tracking-wider mb-1.5">Sarana Pendidikan Anak</span>
+                        <h4 class="text-lg sm:text-xl font-extrabold">Area Bermain & Belajar TKIT Imanulhaq</h4>
+                        <p class="text-xs text-emerald-100 mt-0.5">Lingkungan belajar ceria, aman, dan edukatif lengkap dengan sarana bermain anak usia dini.</p>
                     </div>
                 </div>
             </div>
@@ -1073,9 +1073,9 @@
                 <!-- KARTU 1: TKIT IMANULHAQ (AKSEN TERAKOTA) -->
                 <div id="unit-panel-tkit" class="bg-white rounded-3xl overflow-hidden border border-terracotta-500/20 shadow-xl animate-modal">
                     <div class="grid lg:grid-cols-12">
-                        <div class="lg:col-span-5 relative min-h-[280px] bg-emerald-950 flex flex-col justify-between p-6 sm:p-8 text-white">
-                            <img id="tkit-illustration-img" src="gambar%20imanulhaq.webp" alt="Area Belajar dan Bermain TKIT Imanulhaq" class="absolute inset-0 w-full h-full object-cover opacity-85">
-                            <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/45 to-emerald-950/20"></div>
+                        <div class="lg:col-span-5 relative min-h-[300px] bg-emerald-950 flex flex-col justify-between p-6 sm:p-8 text-white">
+                            <img id="tkit-illustration-img" src="./imanulhaq.jpg" alt="Area Bermain & Belajar TKIT Imanulhaq" class="absolute inset-0 w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/40 to-emerald-950/25"></div>
                             
                             <div class="relative z-10 flex items-center justify-between gap-2">
                                 <span class="px-3.5 py-1.5 rounded-xl bg-terracotta-500 text-white text-xs font-extrabold shadow">
@@ -1147,9 +1147,9 @@
                 <!-- KARTU 2: TPQ IMANULHAQ (AKSEN HIJAU ZAMRUD) -->
                 <div id="unit-panel-tpq" class="bg-white rounded-3xl overflow-hidden border border-emerald-900/15 shadow-xl animate-modal">
                     <div class="grid lg:grid-cols-12">
-                        <div class="lg:col-span-5 relative min-h-[280px] bg-emerald-950 flex flex-col justify-between p-6 sm:p-8 text-white">
-                            <img id="tpq-illustration-img" src="masjid.jpeg" alt="Masjid Al-Muhajirin Pusat TPQ Imanulhaq" class="absolute inset-0 w-full h-full object-cover opacity-75">
-                            <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/55 to-emerald-950/25"></div>
+                        <div class="lg:col-span-5 relative min-h-[300px] bg-emerald-950 flex flex-col justify-between p-6 sm:p-8 text-white">
+                            <img id="tpq-illustration-img" src="./masjid.jpg" alt="Gedung Masjid Al-Muhajirin Pusat TPQ Imanulhaq" class="absolute inset-0 w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/45 to-emerald-950/25"></div>
                             
                             <div class="relative z-10 flex items-center justify-between gap-2">
                                 <span class="px-3.5 py-1.5 rounded-xl bg-emerald-700 text-white text-xs font-extrabold shadow">
@@ -1547,12 +1547,12 @@
                 <div class="p-4 rounded-2xl bg-cream-50 border border-emerald-900/10 space-y-3">
                     <div class="flex flex-wrap items-center justify-between gap-2">
                         <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider">Foto Dokumentasi Kegiatan</label>
-                        <div class="flex flex-wrap gap-1.5">
+                        <div class="flex flex-wrap items-center gap-1.5">
                             <button type="button" onclick="applyNewsPresetPhoto('masjid')" class="px-2.5 py-1 rounded-lg bg-emerald-100 hover:bg-emerald-200 text-emerald-900 text-[11px] font-bold transition-colors">
-                                + Foto Masjid
+                                + Foto Masjid (masjid.jpg)
                             </button>
-                            <button type="button" onclick="applyNewsPresetPhoto('tkit')" class="px-2.5 py-1 rounded-lg bg-terracotta-100 hover:bg-terracotta-200 text-terracotta-800 text-[11px] font-bold transition-colors">
-                                + Foto Area TKIT
+                            <button type="button" onclick="applyNewsPresetPhoto('tkit')" class="px-2.5 py-1 rounded-lg bg-terracotta-100 hover:bg-terracotta-200 text-terracotta-700 text-[11px] font-bold transition-colors">
+                                + Foto TKIT (imanulhaq.jpg)
                             </button>
                         </div>
                     </div>
@@ -1565,22 +1565,13 @@
                             </label>
                         </div>
                         <div>
-                            <input type="text" id="news-url-input" oninput="handleImageUrlInput(event)" placeholder="Atau path/URL foto (misal: masjid.jpeg)" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-700 text-xs">
+                            <input type="text" id="news-url-input" oninput="handleImageUrlInput(event)" placeholder="Atau path/URL foto (./masjid.jpg / https://...)" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-700 text-xs">
                         </div>
                     </div>
-                    <div class="flex flex-wrap items-center gap-2">
-                        <span class="text-[11px] font-semibold text-slate-500">Pilih Cepat Foto Galeri GitHub:</span>
-                        <button type="button" onclick="setNewsPresetPhoto('masjid.jpeg')" class="px-2.5 py-1 rounded-lg bg-emerald-100 hover:bg-emerald-200 text-emerald-900 text-[11px] font-bold transition-colors">
-                            Foto Masjid Al-Muhajirin
-                        </button>
-                        <button type="button" onclick="setNewsPresetPhoto('gambar%20imanulhaq.webp')" class="px-2.5 py-1 rounded-lg bg-terracotta-100 hover:bg-terracotta-200 text-terracotta-700 text-[11px] font-bold transition-colors">
-                            Foto Area TKIT Imanulhaq
-                        </button>
-                    </div>
                     <div class="flex items-center gap-4 pt-1">
-                        <img id="news-image-preview" src="masjid.jpeg" alt="Preview" class="w-28 h-20 object-cover rounded-xl border border-slate-200 bg-emerald-950">
+                        <img id="news-image-preview" src="" alt="Preview" class="w-28 h-20 object-cover rounded-xl border border-slate-200 bg-emerald-950">
                         <p class="text-[11px] text-slate-500">
-                            Pilih file gambar dari perangkat Anda, gunakan foto galeri GitHub (<code class="font-semibold">masjid.jpeg</code> / <code class="font-semibold">gambar%20imanulhaq.webp</code>), atau tempel URL gambar.
+                            Pilih file gambar dari perangkat Anda, gunakan tombol preset foto resmi repository, atau masukkan path/URL gambar.
                         </p>
                     </div>
                 </div>
@@ -1824,88 +1815,73 @@
             sosial: createSvgIllustration('sosial')
         };
 
-        // --- SMART MULTI-PATH IMAGE LOADER (LOKAL + GITHUB PAGES + FALLBACK SVG) ---
+        // --- SMART MULTI-PATH LOADER UNTUK GITHUB PAGES (https://pungpurwanto.github.io/imanulhaq/) ---
         const GITHUB_PAGES_BASE = 'https://pungpurwanto.github.io/imanulhaq';
 
-        const IMAGE_CANDIDATES = {
-            masjid: [
-                './masjid.jpeg',
-                `${GITHUB_PAGES_BASE}/masjid.jpeg`,
-                './Masjid.jpeg',
-                './masjid.jpg',
-                './images/masjid.jpeg',
-                SVG_ASSETS.masjid
-            ],
-            tkit: [
-                './gambar%20imanulhaq.webp',
-                `${GITHUB_PAGES_BASE}/gambar%20imanulhaq.webp`,
-                './gambar imanulhaq.webp',
-                './gambar-imanulhaq.webp',
-                './images/gambar%20imanulhaq.webp',
-                SVG_ASSETS.tkit
-            ]
-        };
-
-        function loadSmartImage(imgEl, customUrl, candidateKey) {
+        function applySmartImageWithFallback(imgEl, primarySrc, type) {
             if (!imgEl) return;
-            const baseList = IMAGE_CANDIDATES[candidateKey] || [SVG_ASSETS.masjid];
-            const sources = [];
-            if (customUrl && typeof customUrl === 'string' && customUrl.trim() !== '') {
-                sources.push(customUrl.trim());
-            }
-            baseList.forEach(src => {
-                if (!sources.includes(src)) sources.push(src);
-            });
+            const candidates = [];
+            if (primarySrc) candidates.push(primarySrc);
 
-            let attempt = 0;
-            function tryNextSource() {
-                if (attempt >= sources.length) return;
-                const nextSrc = sources[attempt++];
-                imgEl.onerror = function() {
-                    tryNextSource();
-                };
-                imgEl.src = nextSrc;
+            if (type === 'masjid') {
+                candidates.push(
+                    './masjid.jpg',
+                    'masjid.jpg',
+                    `${GITHUB_PAGES_BASE}/masjid.jpg`,
+                    './Masjid.jpg',
+                    `${GITHUB_PAGES_BASE}/Masjid.jpg`
+                );
+            } else if (type === 'tkit') {
+                candidates.push(
+                    './imanulhaq.jpg',
+                    'imanulhaq.jpg',
+                    `${GITHUB_PAGES_BASE}/imanulhaq.jpg`,
+                    './Imanulhaq.jpg',
+                    `${GITHUB_PAGES_BASE}/Imanulhaq.jpg`
+                );
             }
-            tryNextSource();
+
+            const uniqueCandidates = [...new Set(candidates.filter(Boolean))];
+            let idx = 0;
+
+            imgEl.onerror = function() {
+                idx++;
+                if (idx < uniqueCandidates.length) {
+                    this.src = uniqueCandidates[idx];
+                } else {
+                    this.onerror = null;
+                    this.src = type === 'tkit' ? SVG_ASSETS.tkit : SVG_ASSETS.masjid;
+                }
+            };
+
+            imgEl.src = uniqueCandidates[0];
         }
 
-        function resolveNewsImage(imageVal, category) {
-            if (!imageVal || imageVal === './masjid.jpeg' || imageVal === 'masjid.jpeg') {
-                return `${GITHUB_PAGES_BASE}/masjid.jpeg`;
+        function resolveNewsImageSrc(src) {
+            if (!src) return SVG_ASSETS.masjid;
+            if (src === './masjid.jpg' || src === 'masjid.jpg') {
+                return window.location.protocol === 'file:' ? `${GITHUB_PAGES_BASE}/masjid.jpg` : './masjid.jpg';
             }
-            if (imageVal === './gambar imanulhaq.webp' || imageVal === './gambar%20imanulhaq.webp' || imageVal === 'gambar imanulhaq.webp') {
-                return `${GITHUB_PAGES_BASE}/gambar%20imanulhaq.webp`;
+            if (src === './imanulhaq.jpg' || src === 'imanulhaq.jpg') {
+                return window.location.protocol === 'file:' ? `${GITHUB_PAGES_BASE}/imanulhaq.jpg` : './imanulhaq.jpg';
             }
-            if (imageVal) return imageVal;
-            if (category === 'Pendidikan TKIT') return `${GITHUB_PAGES_BASE}/gambar%20imanulhaq.webp`;
-            if (category === 'Sosial Kemasyarakatan') return SVG_ASSETS.sosial;
-            return `${GITHUB_PAGES_BASE}/masjid.jpeg`;
+            return src;
         }
 
-        function handleNewsImgError(imgEl, category) {
-            const fallbackSvg = category === 'Pendidikan TKIT' ? SVG_ASSETS.tkit :
-                                category === 'Pendidikan TPQ' ? SVG_ASSETS.tpq :
-                                category === 'Sosial Kemasyarakatan' ? SVG_ASSETS.sosial :
-                                SVG_ASSETS.masjid;
-            if (imgEl.src.includes('github.io/imanulhaq/masjid.jpeg')) {
-                imgEl.onerror = function() { this.onerror = null; this.src = fallbackSvg; };
-                imgEl.src = './masjid.jpeg';
-            } else if (imgEl.src.includes('github.io/imanulhaq/gambar%20imanulhaq.webp')) {
-                imgEl.onerror = function() { this.onerror = null; this.src = fallbackSvg; };
-                imgEl.src = './gambar%20imanulhaq.webp';
-            } else {
-                imgEl.onerror = null;
-                imgEl.src = fallbackSvg;
-            }
+        function getNewsFallbackSvg(item) {
+            if (item.category === 'Pendidikan TKIT') return SVG_ASSETS.tkit;
+            if (item.category === 'Pendidikan TPQ') return SVG_ASSETS.tpq;
+            if (item.category === 'Sosial Kemasyarakatan') return SVG_ASSETS.sosial;
+            return SVG_ASSETS.masjid;
         }
 
         // --- 2. DEFAULT DATA CMS (KONTEN WEBSITE) ---
-        const CMS_STORAGE_KEY = 'imanulhaq_cms_v7';
+        const CMS_STORAGE_KEY = 'imanulhaq_cms_v8';
 
         const DEFAULT_CMS_DATA = {
             logoUrl: OFFICIAL_LOGO_DATA_URI,
-            masjidPhoto: `${GITHUB_PAGES_BASE}/masjid.jpeg`,
-            tkitPhoto: `${GITHUB_PAGES_BASE}/gambar%20imanulhaq.webp`,
+            masjidPhoto: './masjid.jpg',
+            tkitPhoto: './imanulhaq.jpg',
             yayasanName: 'YAYASAN IMANULHAQ',
             yayasanTagline: 'Pendidikan & Sosial Kemasyarakatan',
             heroTitle: "Membentuk Generasi Qur'ani & Menebar Manfaat Sosial Umat",
@@ -1987,7 +1963,7 @@
         };
 
         // --- 3. DEFAULT DATA BERITA ---
-        const NEWS_STORAGE_KEY = 'imanulhaq_news_v5';
+        const NEWS_STORAGE_KEY = 'imanulhaq_news_v6';
 
         const DEFAULT_NEWS = [
             {
@@ -1996,7 +1972,7 @@
                 category: 'Pendidikan TKIT',
                 date: '2026-12-10',
                 author: 'Panitia PPDB TKIT Imanulhaq',
-                image: `${GITHUB_PAGES_BASE}/gambar%20imanulhaq.webp`,
+                image: './imanulhaq.jpg',
                 summary: 'Yayasan Imanulhaq membuka pendaftaran siswa baru TKIT Imanulhaq dan santri TPQ Imanulhaq di Komplek Masjid Al-Muhajirin Perum Telaga Murni Blok E.',
                 content: `Alhamdulillah, Yayasan Imanulhaq kembali membuka Penerimaan Peserta Didik Baru (PPDB) untuk unit pendidikan TKIT Imanulhaq (Kelompok A & B) serta santri baru TPQ Imanulhaq untuk Tahun Ajaran 2026/2027.\n\nKegiatan pembelajaran dipusatkan di Komplek Masjid Al-Muhajirin, Perum Telaga Murni Blok E, Cikarang Barat dengan lingkungan yang aman, kondusif, dan Islami.\n\nOrang tua/wali murid dapat langsung mengunjungi sekretariat Yayasan Imanulhaq setiap hari Senin hingga Sabtu pukul 08.00 – 16.00 WIB untuk memperoleh formulir pendaftaran dan konsultasi kurikulum pembelajaran.`
             },
@@ -2006,7 +1982,7 @@
                 category: 'Pendidikan TPQ',
                 date: '2026-11-28',
                 author: 'Siti Kalimah (Kepala TPQ)',
-                image: `${GITHUB_PAGES_BASE}/masjid.jpeg`,
+                image: './masjid.jpg',
                 summary: 'Puluhan santri TPQ Imanulhaq mengikuti ujian hafalan Al-Qur\'an Juz 30 di serambi utama Masjid Al-Muhajirin disaksikan oleh orang tua santri.',
                 content: `Suasana haru dan bangga menyelimuti serambi utama Masjid Al-Muhajirin Perum Telaga Murni Blok E saat berlangsungnya kegiatan Munaqosyah Tahfidz Juz 'Amma bagi para santri TPQ Imanulhaq.\n\nSebanyak 42 santri diuji kelancaran hafalan, makharijul huruf, serta ketepatan tajwid oleh tim penguji ustadz dan ustadzah TPQ Imanulhaq.\n\nProgram ini merupakan komitmen berkelanjutan Yayasan Imanulhaq dalam mencetak generasi cinta Al-Qur'an sejak usia dini di wilayah Cikarang Barat.`
             },
@@ -2026,7 +2002,7 @@
                 category: 'Umum Yayasan',
                 date: '2026-10-30',
                 author: 'Purwanto (Sekretaris Yayasan)',
-                image: `${GITHUB_PAGES_BASE}/masjid.jpeg`,
+                image: './masjid.jpg',
                 summary: 'Pengurus Yayasan Imanulhaq menyusun program kerja strategis peningkatan sarana ruang kelas TKIT/TPQ serta pelayanan sosial masyarakat.',
                 content: `Bertempat di Aula Sekretariat Komplek Masjid Al-Muhajirin, Perum Telaga Murni Blok E, jajaran Dewan Pendiri, Dewan Pengawas, dan Pengurus Harian Yayasan Imanulhaq menggelar Rapat Kerja Semester.\n\nAgenda utama meliputi peningkatan kualitas sarana belajar TKIT Imanulhaq dan TPQ Imanulhaq, penguatan digitalisasi informasi kegiatan melalui website resmi yayasan, serta perluasan jangkauan program sosial kemasyarakatan di Cikarang Barat.`
             }
@@ -2066,8 +2042,8 @@
                 if (!cmsData.logoUrl || typeof cmsData.logoUrl !== 'string' || !cmsData.logoUrl.startsWith('data:image/')) {
                     cmsData.logoUrl = OFFICIAL_LOGO_DATA_URI;
                 }
-                if (!cmsData.masjidPhoto) cmsData.masjidPhoto = `${GITHUB_PAGES_BASE}/masjid.jpeg`;
-                if (!cmsData.tkitPhoto) cmsData.tkitPhoto = `${GITHUB_PAGES_BASE}/gambar%20imanulhaq.webp`;
+                if (!cmsData.masjidPhoto) cmsData.masjidPhoto = './masjid.jpg';
+                if (!cmsData.tkitPhoto) cmsData.tkitPhoto = './imanulhaq.jpg';
             } catch (e) {
                 cmsData = JSON.parse(JSON.stringify(DEFAULT_CMS_DATA));
             }
@@ -2099,18 +2075,18 @@
                 img.src = activeLogo;
                 img.onerror = function() {
                     this.onerror = null;
-                    this.src = OFFICIAL_LOGO_DATA_URI;
-                };
-            });
-
-            // Terapkan Foto Masjid Al-Muhajirin via Smart Multi-Path Loader
+            // Terapkan Foto Masjid Al-Muhajirin (./masjid.jpg + Smart Multi-Path Loader)
+            const masjidSrc = cmsData.masjidPhoto || './masjid.jpg';
             ['hero-illustration-img', 'profil-masjid-showcase-img', 'tpq-illustration-img'].forEach(elId => {
-                loadSmartImage(document.getElementById(elId), cmsData.masjidPhoto, 'masjid');
+                const el = document.getElementById(elId);
+                applySmartImageWithFallback(el, masjidSrc, 'masjid');
             });
 
-            // Terapkan Foto Area Bermain & Belajar TKIT Imanulhaq via Smart Multi-Path Loader
+            // Terapkan Foto Area Bermain & Belajar TKIT Imanulhaq (./imanulhaq.jpg + Smart Multi-Path Loader)
+            const tkitSrc = cmsData.tkitPhoto || './imanulhaq.jpg';
             ['tkit-illustration-img', 'profil-tkit-showcase-img'].forEach(elId => {
-                loadSmartImage(document.getElementById(elId), cmsData.tkitPhoto, 'tkit');
+                const el = document.getElementById(elId);
+                applySmartImageWithFallback(el, tkitSrc, 'tkit');
             });
 
             // Identitas & Hero (dengan highlight dua warna Zamrud & Terakota pada judul bawaan)
@@ -2208,15 +2184,15 @@
             const masjidInput = document.getElementById('cms-masjid-photo');
             const masjidPrev = document.getElementById('cms-masjid-preview');
             if (masjidInput && masjidPrev) {
-                masjidInput.value = cmsData.masjidPhoto || `${GITHUB_PAGES_BASE}/masjid.jpeg`;
-                loadSmartImage(masjidPrev, masjidInput.value, 'masjid');
+                masjidInput.value = cmsData.masjidPhoto || './masjid.jpg';
+                applySmartImageWithFallback(masjidPrev, masjidInput.value, 'masjid');
             }
 
             const tkitInput = document.getElementById('cms-tkit-photo');
             const tkitPrev = document.getElementById('cms-tkit-preview');
             if (tkitInput && tkitPrev) {
-                tkitInput.value = cmsData.tkitPhoto || `${GITHUB_PAGES_BASE}/gambar%20imanulhaq.webp`;
-                loadSmartImage(tkitPrev, tkitInput.value, 'tkit');
+                tkitInput.value = cmsData.tkitPhoto || './imanulhaq.jpg';
+                applySmartImageWithFallback(tkitPrev, tkitInput.value, 'tkit');
             }
 
             document.getElementById('cms-yayasan-name').value = cmsData.yayasanName;
@@ -2372,8 +2348,8 @@
         // Handler Simpan Form CMS
         function saveCmsProfil(e) {
             e.preventDefault();
-            cmsData.masjidPhoto = document.getElementById('cms-masjid-photo').value.trim() || `${GITHUB_PAGES_BASE}/masjid.jpeg`;
-            cmsData.tkitPhoto = document.getElementById('cms-tkit-photo').value.trim() || `${GITHUB_PAGES_BASE}/gambar%20imanulhaq.webp`;
+            cmsData.masjidPhoto = document.getElementById('cms-masjid-photo').value.trim() || './masjid.jpg';
+            cmsData.tkitPhoto = document.getElementById('cms-tkit-photo').value.trim() || './imanulhaq.jpg';
             cmsData.yayasanName = document.getElementById('cms-yayasan-name').value.trim();
             cmsData.yayasanTagline = document.getElementById('cms-yayasan-tagline').value.trim();
             cmsData.heroTitle = document.getElementById('cms-hero-title').value.trim();
@@ -2647,7 +2623,7 @@
             grid.innerHTML = filtered.map(item => `
                 <article class="bg-white rounded-3xl overflow-hidden border border-emerald-900/10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
                     <div class="relative h-52 bg-emerald-950 overflow-hidden">
-                        <img src="${resolveNewsImage(item.image, item.category)}" alt="${escapeHtml(item.title)}" onerror="handleNewsImgError(this, '${escapeHtml(item.category)}')" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <img src="${resolveNewsImageSrc(item.image)}" alt="${escapeHtml(item.title)}" onerror="this.onerror=null; this.src='${getNewsFallbackSvg(item)}'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
                         <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-xl text-[11px] font-extrabold shadow ${getCategoryBadgeClass(item.category)}">
                             ${escapeHtml(item.category)}
                         </span>
@@ -2695,8 +2671,11 @@
             if (!article) return;
 
             const modalImg = document.getElementById('modal-news-img');
-            modalImg.onerror = function() { handleNewsImgError(this, article.category); };
-            modalImg.src = resolveNewsImage(article.image, article.category);
+            modalImg.onerror = function() {
+                this.onerror = null;
+                this.src = getNewsFallbackSvg(article);
+            };
+            modalImg.src = resolveNewsImageSrc(article.image);
             document.getElementById('modal-news-cat').textContent = article.category;
             document.getElementById('modal-news-date').textContent = formatIndonesianDate(article.date);
             document.getElementById('modal-news-author').textContent = article.author;
@@ -2810,7 +2789,7 @@
                 <tr class="hover:bg-slate-800/60 transition-colors">
                     <td class="py-3.5 px-4">
                         <div class="flex items-center gap-3">
-                            <img src="${resolveNewsImage(item.image, item.category)}" alt="Thumb" onerror="handleNewsImgError(this, '${escapeHtml(item.category)}')" class="w-12 h-12 rounded-xl object-cover shrink-0 border border-slate-700 bg-emerald-950">
+                            <img src="${resolveNewsImageSrc(item.image)}" alt="Thumb" onerror="this.onerror=null; this.src='${getNewsFallbackSvg(item)}'" class="w-12 h-12 rounded-xl object-cover shrink-0 border border-slate-700 bg-emerald-950">
                             <div>
                                 <p class="font-bold text-white line-clamp-1 max-w-xs sm:max-w-md">${escapeHtml(item.title)}</p>
                                 <p class="text-xs text-slate-400 line-clamp-1 max-w-xs sm:max-w-md mt-0.5">${escapeHtml(item.summary)}</p>
@@ -2869,36 +2848,34 @@
                 if (item.image && item.image.startsWith('data:image')) {
                     currentUploadedImageBase64 = item.image;
                     document.getElementById('news-url-input').value = '';
+                    previewImg.src = item.image;
                 } else {
-                    document.getElementById('news-url-input').value = resolveNewsImage(item.image, item.category);
+                    document.getElementById('news-url-input').value = item.image || '';
+                    previewImg.onerror = function() { this.onerror = null; this.src = getNewsFallbackSvg(item); };
+                    previewImg.src = resolveNewsImageSrc(item.image);
                 }
-                previewImg.onerror = function() { handleNewsImgError(this, item.category); };
-                previewImg.src = resolveNewsImage(item.image, item.category);
             } else {
                 titleHeading.textContent = 'Tambah Berita Kegiatan Baru';
                 document.getElementById('news-id').value = '';
                 document.getElementById('news-date-input').value = new Date().toISOString().split('T')[0];
                 document.getElementById('news-author-input').value = 'Humas Yayasan Imanulhaq';
-                previewImg.onerror = function() { handleNewsImgError(this, 'Umum Yayasan'); };
-                previewImg.src = `${GITHUB_PAGES_BASE}/masjid.jpeg`;
+                previewImg.src = SVG_ASSETS.masjid;
             }
 
             document.getElementById('news-form-modal').classList.remove('hidden');
             document.body.classList.add('overflow-hidden');
         }
 
-        function applyNewsPresetPhoto(type) {
+        function applyNewsPresetPhoto(preset) {
             currentUploadedImageBase64 = '';
             const urlInput = document.getElementById('news-url-input');
             const previewImg = document.getElementById('news-image-preview');
-            if (type === 'masjid') {
-                const url = cmsData.masjidPhoto || `${GITHUB_PAGES_BASE}/masjid.jpeg`;
-                urlInput.value = url;
-                loadSmartImage(previewImg, url, 'masjid');
+            if (preset === 'masjid') {
+                urlInput.value = './masjid.jpg';
+                applySmartImageWithFallback(previewImg, './masjid.jpg', 'masjid');
             } else {
-                const url = cmsData.tkitPhoto || `${GITHUB_PAGES_BASE}/gambar%20imanulhaq.webp`;
-                urlInput.value = url;
-                loadSmartImage(previewImg, url, 'tkit');
+                urlInput.value = './imanulhaq.jpg';
+                applySmartImageWithFallback(previewImg, './imanulhaq.jpg', 'tkit');
             }
         }
 
@@ -2935,11 +2912,13 @@
 
         function handleImageUrlInput(event) {
             const url = event.target.value.trim();
+            const previewImg = document.getElementById('news-image-preview');
             if (url) {
                 currentUploadedImageBase64 = '';
-                bindImageWithFallback(document.getElementById('news-image-preview'), url, SVG_ASSETS.masjid);
+                previewImg.onerror = function() { this.onerror = null; this.src = SVG_ASSETS.masjid; };
+                previewImg.src = resolveNewsImageSrc(url);
             } else {
-                bindImageWithFallback(document.getElementById('news-image-preview'), GITHUB_PHOTOS.masjid, SVG_ASSETS.masjid);
+                previewImg.src = SVG_ASSETS.masjid;
             }
         }
 

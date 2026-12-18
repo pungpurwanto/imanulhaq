@@ -1479,11 +1479,10 @@
       document.getElementById("topbarPhone").querySelector("span").textContent = c.phone;
       document.getElementById("heroBadgeLocation").textContent = c.address;
       //document.getElementById("heroTitle").textContent = c.heroTitle;
+      
       const heroTitleEl = document.getElementById("heroTitle");
-        if (c.heroTitle === DEFAULT_STATE.cms.heroTitle) {
-        heroTitleEl.innerHTML = `Membentuk <span class="text-emeraldbrand-800">Generasi Qur'ani</span> & Menebar <span class="text-terracotta-500">Manfaat Sosial</span> Umat`;
-        } else {
-        heroTitleEl.textContent = c.heroTitle;
+        if (heroTitleEl) {
+        heroTitleEl.innerHTML = `Membentuk <span class="text-emeraldbrand-800">Generasi Qur'ani</span> &amp; Menebar <span class="text-terracotta-500">Manfaat Sosial</span> Umat`;
         }
       document.getElementById("profileParagraph1").textContent = c.profileP1;
       document.getElementById("profileParagraph2").textContent = c.profileP2;

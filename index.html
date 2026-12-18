@@ -1475,6 +1475,13 @@
 
     function applyCmsToDom() {
       const c = appState.cms;
+const heroTitleEl = document.getElementById("heroTitle");
+if (c.heroTitle === DEFAULT_STATE.cms.heroTitle) {
+  heroTitleEl.innerHTML = `Membentuk <span class="text-emeraldbrand-800">Generasi Qur'ani</span> & Menebar <span class="text-terracotta-500">Manfaat Sosial</span> Umat`;
+} else {
+  heroTitleEl.textContent = c.heroTitle;
+}
+      
       document.getElementById("topbarAddress").textContent = c.address;
       document.getElementById("topbarPhone").querySelector("span").textContent = c.phone;
       document.getElementById("heroBadgeLocation").textContent = c.address;

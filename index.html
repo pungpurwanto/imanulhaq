@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yayasan Imanulhaq | Pendidikan & Sosial Kemasyarakatan - Perum Telaga Murni</title>
+  <title>Yayasan Imanulhaq | Pendidikan &amp; Sosial Kemasyarakatan - Perum Telaga Murni</title>
   <link id="faviconLink" rel="icon" type="image/png" href="logoimanulhaq.png" />
 
   <!-- Tailwind CSS -->
@@ -121,7 +121,7 @@
 
   <!-- ==================== GLOBAL IMAGE & LOGO HANDLER ==================== -->
   <script>
-    // Vektor Resmi Logo Yayasan Imanul Haq - Perum Telaga Murni (2003) sebagai fallback akhir
+    // Vektor Resmi Logo Yayasan Imanul Haq - Perum Telaga Murni sebagai fallback akhir
     function buildOfficialLogoSvgDataUri() {
       const topText = "YAYASAN IMANUL HAQ";
       const bottomText = "PERUM TELAGA MURNI";
@@ -173,7 +173,7 @@
             <path d="M255,95 A14,14 0 1,0 264,118 A11,11 0 1,1 255,95 Z" fill="#111827"/>
             <polygon points="256,101 258,106 263,106 259,109 260,114 256,111 252,114 253,109 249,106 254,106" fill="#111827"/>
             <polyline points="72,238 190,238 190,198 332,198" fill="none" stroke="#111827" stroke-width="7" stroke-linejoin="miter"/>
-            <text x="160" y="286" fill="#111827" font-family="Amiri, serif" font-weight="700" font-size="64" text-anchor="middle">٢٠٠٣</text>
+            <text x="160" y="286" fill="#111827" font-family="Amiri, serif" font-weight="700" font-size="60" text-anchor="middle">٢٠٢٤</text>
           </g>
         </svg>
       `.trim();
@@ -196,10 +196,14 @@
       }
     };
 
-    // Ilustrasi fallback untuk foto Masjid & TKIT/TPQ jika file eksternal belum ditemukan
+    // Ilustrasi fallback untuk foto Gedung Sekolah, Masjid & TKIT/TPQ
     function buildSceneFallbackUri(type) {
       if (type === "tkit") {
-        const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#FFF4ED"/><circle cx="670" cy="95" r="55" fill="#FDBA74" opacity="0.5"/><rect x="0" y="380" width="800" height="120" fill="#D1FAE5"/><rect x="110" y="165" width="330" height="215" rx="18" fill="#FFFFFF" stroke="#EA7632" stroke-width="6"/><polygon points="90,170 275,85 460,170" fill="#EA7632"/><rect x="155" y="215" width="65" height="65" rx="8" fill="#BAE6FD"/><rect x="330" y="215" width="65" height="65" rx="8" fill="#BAE6FD"/><rect x="242" y="255" width="66" height="125" rx="8" fill="#065F46"/><path d="M515,210 L625,380 L585,380 L495,240 Z" fill="#EA7632"/><rect x="495" y="195" width="22" height="185" fill="#065F46"/><text x="400" y="445" font-family="sans-serif" font-weight="800" font-size="24" fill="#065F46" text-anchor="middle">Area Bermain & Belajar TKIT Imanulhaq</text></svg>`;
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#FFF4ED"/><circle cx="670" cy="95" r="55" fill="#FDBA74" opacity="0.5"/><rect x="0" y="380" width="800" height="120" fill="#D1FAE5"/><rect x="110" y="165" width="330" height="215" rx="18" fill="#FFFFFF" stroke="#EA7632" stroke-width="6"/><polygon points="90,170 275,85 460,170" fill="#EA7632"/><rect x="155" y="215" width="65" height="65" rx="8" fill="#BAE6FD"/><rect x="330" y="215" width="65" height="65" rx="8" fill="#BAE6FD"/><rect x="242" y="255" width="66" height="125" rx="8" fill="#065F46"/><path d="M515,210 L625,380 L585,380 L495,240 Z" fill="#EA7632"/><rect x="495" y="195" width="22" height="185" fill="#065F46"/><text x="400" y="445" font-family="sans-serif" font-weight="800" font-size="24" fill="#065F46" text-anchor="middle">Area Bermain &amp; Belajar TKIT Imanulhaq</text></svg>`;
+        return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+      }
+      if (type === "sekolah") {
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#ECFDF5"/><rect x="0" y="370" width="800" height="130" fill="#D1FAE5"/><rect x="120" y="140" width="560" height="230" rx="20" fill="#FFFFFF" stroke="#065F46" stroke-width="6"/><rect x="160" y="180" width="480" height="80" rx="10" fill="#065F46"/><text x="400" y="218" font-family="sans-serif" font-weight="800" font-size="22" fill="#FFFFFF" text-anchor="middle">YAYASAN PENDIDIKAN ISLAM</text><text x="400" y="246" font-family="sans-serif" font-weight="800" font-size="24" fill="#FDBA74" text-anchor="middle">TKIT &amp; TPQ IMANUL HAQ</text><text x="400" y="440" font-family="sans-serif" font-weight="700" font-size="20" fill="#065F46" text-anchor="middle">Komplek Masjid Al-Muhajirin, Telaga Murni Blok E</text></svg>`;
         return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
       }
       const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#065F46"/><stop offset="100%" stop-color="#047857"/></linearGradient></defs><rect width="800" height="500" fill="url(#sky)"/><rect x="0" y="395" width="800" height="105" fill="#FAF8F5"/><path d="M295,195 C295,115 505,115 505,195 Z" fill="#EA7632"/><rect x="396" y="82" width="8" height="36" fill="#FDE68A"/><circle cx="400" cy="76" r="11" fill="#FDE68A"/><rect x="210" y="195" width="380" height="200" rx="12" fill="#FFFFFF"/><rect x="145" y="135" width="46" height="260" rx="6" fill="#E2E8F0"/><path d="M142,135 C142,102 194,102 194,135 Z" fill="#EA7632"/><rect x="609" y="135" width="46" height="260" rx="6" fill="#E2E8F0"/><path d="M606,135 C606,102 658,102 658,135 Z" fill="#EA7632"/><path d="M355,395 L355,285 A45,45 0 0,1 445,285 L445,395 Z" fill="#065F46"/><text x="400" y="452" font-family="sans-serif" font-weight="800" font-size="23" fill="#065F46" text-anchor="middle">Masjid Al-Muhajirin • Yayasan Imanulhaq</text></svg>`;
@@ -208,10 +212,19 @@
 
     const FALLBACK_MASJID_URI = buildSceneFallbackUri("masjid");
     const FALLBACK_TKIT_URI = buildSceneFallbackUri("tkit");
+    const FALLBACK_SEKOLAH_URI = buildSceneFallbackUri("sekolah");
 
     window.handlePhotoFallback = function(imgEl, kind) {
       const step = parseInt(imgEl.dataset.fallbackStep || "0", 10);
-      if (kind === "tkit") {
+      if (kind === "sekolah") {
+        if (step === 0) {
+          imgEl.dataset.fallbackStep = "1";
+          imgEl.src = "imanulhaq.jpg";
+        } else {
+          imgEl.onerror = null;
+          imgEl.src = FALLBACK_SEKOLAH_URI;
+        }
+      } else if (kind === "tkit") {
         if (step === 0) {
           imgEl.dataset.fallbackStep = "1";
           imgEl.src = "gambar imanulhaq.webp";
@@ -242,7 +255,7 @@
         <span class="hidden md:inline-flex items-center gap-1.5 text-emeraldbrand-200">
           <i data-lucide="calendar-heart" class="w-3.5 h-3.5 text-terracotta-500"></i>
           <span>Berdiri Sejak 2024 / ١٤٤٥ H</span>
-      
+        </span>
         <span id="topbarPhone" class="inline-flex items-center gap-1 font-semibold text-white">
           <i data-lucide="phone" class="w-3.5 h-3.5 text-terracotta-500"></i>
           <span>0812-8800-2003</span>
@@ -265,7 +278,7 @@
               YAYASAN IMANULHAQ
             </span>
             <span id="navBrandTagline" class="block text-[11px] sm:text-xs font-semibold text-terracotta-600">
-              Pendidikan & Sosial Kemasyarakatan
+              Pendidikan &amp; Sosial Kemasyarakatan
             </span>
           </div>
         </a>
@@ -289,7 +302,7 @@
               </a>
               <a href="#visi-misi" class="flex items-center gap-2.5 px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-emeraldbrand-50 hover:text-emeraldbrand-800">
                 <i data-lucide="compass" class="w-4 h-4 text-terracotta-500"></i>
-                <span>Visi & Misi</span>
+                <span>Visi &amp; Misi</span>
               </a>
               <a href="#struktur-organisasi" class="flex items-center gap-2.5 px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-emeraldbrand-50 hover:text-emeraldbrand-800">
                 <i data-lucide="network" class="w-4 h-4 text-emeraldbrand-700"></i>
@@ -330,19 +343,19 @@
           </div>
 
           <a href="#sosial-kemasyarakatan" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-emeraldbrand-800 hover:bg-emeraldbrand-50 transition">
-            Sosial & Kemasyarakatan
+            Sosial &amp; Kemasyarakatan
           </a>
           <a href="#berita-kegiatan" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-emeraldbrand-800 hover:bg-emeraldbrand-50 transition">
-            Berita & Kegiatan
+            Berita &amp; Kegiatan
           </a>
           <a href="#kontak" class="px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-emeraldbrand-800 hover:bg-emeraldbrand-50 transition">
             Kontak
           </a>
         </nav>
 
-        <!-- Right CTA & Mobile Button -->
+        <!-- Right CTA (Hidden Admin Button) & Mobile Button -->
         <div class="flex items-center gap-2.5">
-          <button onclick="openAdminAccess()" id="headerAdminBtn" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+          <button onclick="openAdminAccess()" id="headerAdminBtn" class="hidden inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
             <i data-lucide="shield-check" class="w-4 h-4"></i>
             <span id="headerAdminBtnLabel">Akses Admin</span>
           </button>
@@ -368,7 +381,7 @@
         </button>
         <div id="mobSubTentang" class="hidden px-3 py-2 space-y-1 bg-white">
           <a href="#profil-yayasan" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-emeraldbrand-50">• Profil Yayasan</a>
-          <a href="#visi-misi" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-emeraldbrand-50">• Visi & Misi</a>
+          <a href="#visi-misi" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-emeraldbrand-50">• Visi &amp; Misi</a>
           <a href="#struktur-organisasi" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-emeraldbrand-50">• Struktur Organisasi</a>
         </div>
       </div>
@@ -390,13 +403,13 @@
       </div>
 
       <a href="#sosial-kemasyarakatan" onclick="closeMobileMenu()" class="block px-3.5 py-2.5 rounded-xl text-sm font-bold text-slate-800 hover:bg-emeraldbrand-50">
-        Sosial & Kemasyarakatan
+        Sosial &amp; Kemasyarakatan
       </a>
       <a href="#berita-kegiatan" onclick="closeMobileMenu()" class="block px-3.5 py-2.5 rounded-xl text-sm font-bold text-slate-800 hover:bg-emeraldbrand-50">
-        Berita & Kegiatan
+        Berita &amp; Kegiatan
       </a>
       <a href="#kontak" onclick="closeMobileMenu()" class="block px-3.5 py-2.5 rounded-xl text-sm font-bold text-slate-800 hover:bg-emeraldbrand-50">
-        Kontak & Alamat
+        Kontak &amp; Alamat
       </a>
     </div>
   </header>
@@ -415,10 +428,12 @@
           <p class="font-arabic text-2xl sm:text-3xl text-emeraldbrand-800 tracking-wide">
             بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
           </p>
-<h1 id="heroTitle" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-[1.15] tracking-tight">
-  Membentuk <span class="text-emeraldbrand-800">Generasi Qur'ani</span> & Menebar <span class="text-terracotta-500">Manfaat Sosial</span> Umat
-</h1>
-          
+
+          <!-- Judul Utama dengan warna permanen: Generasi Qur'ani (#065F46) & Manfaat Sosial (#EA7632) -->
+          <h1 id="heroTitle" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-[1.15] tracking-tight">
+            Membentuk <span style="color:#065F46;">Generasi Qur'ani</span> &amp; Menebar <span style="color:#EA7632;">Manfaat Sosial</span> Umat
+          </h1>
+
           <p id="heroSubtitle" class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
             Yayasan Imanulhaq hadir di tengah warga Perum Telaga Murni Blok E, Cikarang Barat, Kabupaten Bekasi sebagai pusat pendidikan anak Islami melalui <strong>TKIT Imanulhaq</strong> dan <strong>TPQ Imanulhaq</strong> serta gerakan kepedulian sosial kemasyarakatan berbasis masjid.
           </p>
@@ -426,7 +441,7 @@
           <div class="flex flex-wrap items-center gap-3.5 pt-2">
             <a href="#unit-tkit" onclick="selectUnitTab('tkit')" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-bold text-sm shadow-md transition">
               <i data-lucide="graduation-cap" class="w-4 h-4"></i>
-              <span>Unit TKIT & TPQ</span>
+              <span>Unit TKIT &amp; TPQ</span>
             </a>
             <a href="#profil-yayasan" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-emeraldbrand-800 hover:bg-emeraldbrand-900 text-white font-bold text-sm shadow-md transition">
               <i data-lucide="landmark" class="w-4 h-4"></i>
@@ -438,7 +453,7 @@
             </a>
           </div>
 
-          <!-- Quick Stats -->
+          <!-- Quick Stats (Tahun Berdiri 2024) -->
           <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-200/80 max-w-xl">
             <div>
               <span class="block text-xl sm:text-2xl font-extrabold text-emeraldbrand-800">2024</span>
@@ -446,53 +461,58 @@
             </div>
             <div>
               <span class="block text-xl sm:text-2xl font-extrabold text-terracotta-500">2 Unit</span>
-              <span class="text-xs font-medium text-slate-500">TKIT & TPQ Imanulhaq</span>
+              <span class="text-xs font-medium text-slate-500">TKIT &amp; TPQ Imanulhaq</span>
             </div>
             <div>
               <span class="block text-xl sm:text-2xl font-extrabold text-emeraldbrand-800">Aktif</span>
-              <span class="text-xs font-medium text-slate-500">Sosial & Dakwah Umat</span>
+              <span class="text-xs font-medium text-slate-500">Sosial &amp; Dakwah Umat</span>
             </div>
           </div>
         </div>
 
-        <!-- Right Hero Visual Card (Foto Masjid Al-Muhajirin + Logo Resmi + Inset TKIT) -->
+        <!-- Right Hero Visual Card (DYNAMIC SLIDER 5 BERITA TERBARU + Inset imanulhaq1.webp) -->
         <div class="lg:col-span-5">
           <div class="relative bg-white p-3.5 sm:p-4 rounded-3xl shadow-soft border border-slate-200/80">
-            <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-emeraldbrand-900">
-              <img id="heroMasjidImg" src="masjid.jpg" alt="Komplek Masjid Al-Muhajirin Yayasan Imanulhaq" onerror="window.handlePhotoFallback(this, 'masjid')" class="w-full h-full object-cover" />
-              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-900/15 to-transparent"></div>
+            <!-- Hero News Slider -->
+            <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-emeraldbrand-900 group cursor-pointer"
+                 id="heroNewsSlider"
+                 onmouseenter="pauseHeroSlider()"
+                 onmouseleave="resumeHeroSlider()">
+
+              <!-- Slide diisi otomatis oleh JavaScript -->
+              <div id="heroSliderTrack" class="w-full h-full relative" onclick="openCurrentHeroNews()"></div>
 
               <!-- Official Logo Badge Top Right -->
-              <div class="absolute top-3.5 right-3.5 logo-circle-frame w-16 h-16 sm:w-20 sm:h-20 border-2 border-slate-900 shadow-lg">
+              <div class="absolute top-3.5 right-3.5 logo-circle-frame w-14 h-14 sm:w-16 sm:h-16 border-2 border-slate-900 shadow-lg z-20 pointer-events-none">
                 <img id="heroLogoBadgeImg" src="logoimanulhaq.png" alt="Logo Resmi Yayasan Imanul Haq" onerror="window.handleLogoFallback(this)" />
               </div>
 
-              <!-- Caption Overlay Bottom -->
-              <div class="absolute bottom-3.5 left-4 right-4 text-white">
-                <span class="inline-block px-2.5 py-0.5 rounded-md bg-terracotta-500 text-[11px] font-bold uppercase tracking-wider mb-1">
-                  Pusat Kegiatan Yayasan
-                </span>
-                <h2 class="text-base sm:text-lg font-extrabold leading-snug">
-                  Komplek Masjid Al-Muhajirin
-                </h2>
-                <p class="text-xs text-slate-200">
-                  Perumahan Telaga Murni Blok E, Cikarang Barat
-                </p>
-              </div>
+              <!-- Tombol Geser Kiri / Kanan -->
+              <button type="button" onclick="event.stopPropagation(); prevHeroSlide();" aria-label="Berita Sebelumnya"
+                      class="absolute left-2.5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-slate-900/55 hover:bg-slate-900/85 text-white flex items-center justify-center transition cursor-pointer">
+                <i data-lucide="chevron-left" class="w-5 h-5"></i>
+              </button>
+              <button type="button" onclick="event.stopPropagation(); nextHeroSlide();" aria-label="Berita Berikutnya"
+                      class="absolute right-2.5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-slate-900/55 hover:bg-slate-900/85 text-white flex items-center justify-center transition cursor-pointer">
+                <i data-lucide="chevron-right" class="w-5 h-5"></i>
+              </button>
+
+              <!-- Indikator Titik (Dots) -->
+              <div id="heroSliderDots" class="absolute bottom-3 right-4 z-20 flex items-center gap-1.5" onclick="event.stopPropagation();"></div>
             </div>
 
-            <!-- Inset Card TKIT/TPQ -->
+            <!-- Inset Card Gedung Sekolah (imanulhaq1.webp) -->
             <div class="mt-3.5 flex items-center gap-3.5 p-3 rounded-2xl bg-sandbg border border-slate-200/70">
-              <img id="heroTkitThumbImg" src="imanulhaq.jpg" alt="Area Bermain TKIT & TPQ Imanulhaq" onerror="window.handlePhotoFallback(this, 'tkit')" class="w-20 h-16 rounded-xl object-cover shrink-0 border border-slate-200" />
+              <img id="heroSekolahThumbImg" src="imanulhaq1.webp" alt="Gedung Sekolah TKIT & TPQ Imanul Haq" onerror="window.handlePhotoFallback(this, 'sekolah')" class="w-20 h-16 rounded-xl object-cover shrink-0 border border-slate-200" />
               <div class="min-w-0">
                 <span class="inline-block text-[11px] font-bold text-terracotta-600 uppercase tracking-wide">
-                  Lingkungan Belajar Ramah Anak
+                  Gedung Pendidikan
                 </span>
                 <p class="text-xs sm:text-sm font-bold text-slate-800 truncate">
-                  TKIT & TPQ Imanulhaq Telaga Murni
+                  TKIT &amp; TPQ Imanul Haq
                 </p>
                 <p class="text-xs text-slate-500 line-clamp-1">
-                  Sarana bermain edukatif & pembinaan karakter Islami
+                  Komplek Masjid Al-Muhajirin, Perum Telaga Murni Blok E
                 </p>
               </div>
             </div>
@@ -514,11 +534,11 @@
           </div>
 
           <h2 id="profileHeading" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 leading-tight">
-            Mengabdi untuk Pendidikan Generasi & Kesejahteraan Sosial Umat
+            Mengabdi untuk Pendidikan Generasi &amp; Kesejahteraan Sosial Umat
           </h2>
 
           <p id="profileParagraph1" class="text-slate-600 leading-relaxed text-sm sm:text-base">
-            <strong>Yayasan Imanulhaq</strong> merupakan lembaga sosial dan pendidikan Islam yang berkedudukan di <strong>Komplek Masjid Al-Muhajirin, Perumahan Telaga Murni Blok E, Kecamatan Cikarang Barat, Kabupaten Bekasi</strong>. Sejak berdiri pada tahun 2004, yayasan berkomitmen menjadi mitra orang tua dan masyarakat dalam membina generasi yang berakhlak mulia, cerdas, dan mencintai Al-Qur'an.
+            <strong>Yayasan Imanulhaq</strong> merupakan lembaga sosial dan pendidikan Islam yang berkedudukan di <strong>Komplek Masjid Al-Muhajirin, Perumahan Telaga Murni Blok E, Kecamatan Cikarang Barat, Kabupaten Bekasi</strong>. Sejak berdiri pada tahun 2024, yayasan berkomitmen menjadi mitra orang tua dan masyarakat dalam membina generasi yang berakhlak mulia, cerdas, dan mencintai Al-Qur'an.
           </p>
 
           <p id="profileParagraph2" class="text-slate-600 leading-relaxed text-sm sm:text-base">
@@ -535,10 +555,10 @@
               </div>
             </div>
             <div class="rounded-2xl overflow-hidden border border-slate-200 bg-sandbg">
-              <img src="imanulhaq.jpg" alt="Halaman Bermain TKIT Imanulhaq" onerror="window.handlePhotoFallback(this, 'tkit')" class="w-full h-44 object-cover" />
+              <img src="imanulhaq1.webp" alt="Gedung Yayasan Pendidikan Islam TKIT Imanul Haq" onerror="window.handlePhotoFallback(this, 'sekolah')" class="w-full h-44 object-cover" />
               <div class="p-3">
-                <p class="text-xs font-bold text-terracotta-700">Area Belajar & Bermain TKIT</p>
-                <p class="text-[11px] text-slate-500">Fasilitas bermain edukatif yang aman dan ceria</p>
+                <p class="text-xs font-bold text-terracotta-700">Gedung TKIT &amp; TPQ Imanul Haq</p>
+                <p class="text-[11px] text-slate-500">Fasilitas pendidikan Islam ramah anak di Blok E</p>
               </div>
             </div>
           </div>
@@ -552,7 +572,7 @@
             </div>
             <div>
               <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Landasan Gerak</span>
-              <h3 class="text-xl font-extrabold text-slate-900">Visi & Misi Yayasan</h3>
+              <h3 class="text-xl font-extrabold text-slate-900">Visi &amp; Misi Yayasan</h3>
             </div>
           </div>
 
@@ -576,7 +596,7 @@
               </li>
               <li class="flex items-start gap-2.5">
                 <span class="mt-0.5 w-5 h-5 rounded-full bg-terracotta-100 text-terracotta-600 font-bold text-xs flex items-center justify-center shrink-0">3</span>
-                <span>Menggerakkan program sosial, santunan yatim & dhuafa, serta pelayanan kemasyarakatan di lingkungan Perum Telaga Murni.</span>
+                <span>Menggerakkan program sosial, santunan yatim &amp; dhuafa, serta pelayanan kemasyarakatan di lingkungan Perum Telaga Murni.</span>
               </li>
               <li class="flex items-start gap-2.5">
                 <span class="mt-0.5 w-5 h-5 rounded-full bg-terracotta-100 text-terracotta-600 font-bold text-xs flex items-center justify-center shrink-0">4</span>
@@ -605,7 +625,7 @@
         </p>
       </div>
 
-      <!-- Level 1: Dewan Pendiri & Dewan Pengawas -->
+      <!-- Level 1: Dewan Pendiri & Dewan Pengawas (TANPA tulisan "2 Anggota") -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
         <!-- Dewan Pendiri -->
         <div class="bg-white rounded-3xl p-6 border-2 border-emeraldbrand-700/20 shadow-card">
@@ -805,13 +825,13 @@
               <div class="p-3.5 rounded-2xl bg-white border border-slate-200/80">
                 <span class="block text-xs font-bold text-terracotta-600">Program Unggulan</span>
                 <p id="tkitPrograms" class="text-xs sm:text-sm font-semibold text-slate-800 mt-1">
-                  Tahfidz Juz 30 Anak, Praktik Ibadah & Wudhu, Calistung Kreatif, Outing Class
+                  Tahfidz Juz 30 Anak, Praktik Ibadah &amp; Wudhu, Calistung Kreatif, Outing Class
                 </p>
               </div>
               <div class="p-3.5 rounded-2xl bg-white border border-slate-200/80">
                 <span class="block text-xs font-bold text-emeraldbrand-800">Jadwal Kegiatan Belajar</span>
                 <p id="tkitSchedule" class="text-xs sm:text-sm font-semibold text-slate-800 mt-1">
-                  Senin – Jumat, Pukul 07.30 – 10.30 WIB (Kelompok A & B)
+                  Senin – Jumat, Pukul 07.30 – 10.30 WIB (Kelompok A &amp; B)
                 </p>
               </div>
             </div>
@@ -838,7 +858,7 @@
                   <p id="tpqCardHeadName" class="text-sm font-extrabold text-slate-900">Siti Kalimah</p>
                 </div>
                 <span class="px-3 py-1 rounded-full bg-emeraldbrand-50 text-emeraldbrand-800 text-xs font-bold">
-                  Santri Anak & Remaja
+                  Santri Anak &amp; Remaja
                 </span>
               </div>
             </div>
@@ -862,7 +882,7 @@
               <div class="p-3.5 rounded-2xl bg-white border border-slate-200/80">
                 <span class="block text-xs font-bold text-emeraldbrand-800">Materi Pembelajaran</span>
                 <p id="tpqPrograms" class="text-xs sm:text-sm font-semibold text-slate-800 mt-1">
-                  Iqra / Tilawati, Tahsin Tajwid, Hafalan Juz Amma, Praktik Shalat & Akhlak
+                  Iqra / Tilawati, Tahsin Tajwid, Hafalan Juz Amma, Praktik Shalat &amp; Akhlak
                 </p>
               </div>
               <div class="p-3.5 rounded-2xl bg-white border border-slate-200/80">
@@ -895,7 +915,7 @@
             <span>Khidmat Sosial Umat</span>
           </span>
           <h2 id="socialHeading" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold">
-            Program Sosial & Kemasyarakatan
+            Program Sosial &amp; Kemasyarakatan
           </h2>
           <p id="socialSubtitle" class="text-sm sm:text-base text-emeraldbrand-100">
             Sinergi Yayasan Imanulhaq bersama jamaah Masjid Al-Muhajirin dalam pelayanan sosial warga Perumahan Telaga Murni Blok E dan sekitarnya.
@@ -908,7 +928,7 @@
           <div class="w-12 h-12 rounded-2xl bg-terracotta-500 text-white flex items-center justify-center">
             <i data-lucide="hand-heart" class="w-6 h-6"></i>
           </div>
-          <h3 id="socialCard1Title" class="text-lg font-extrabold">Santunan Yatim & Dhuafa</h3>
+          <h3 id="socialCard1Title" class="text-lg font-extrabold">Santunan Yatim &amp; Dhuafa</h3>
           <p id="socialCard1Desc" class="text-sm text-emeraldbrand-100 leading-relaxed">
             Penyaluran bantuan pendidikan, paket sembako berkala, dan santunan hari besar Islam bagi anak yatim serta keluarga prasejahtera di sekitar Telaga Murni.
           </p>
@@ -918,7 +938,7 @@
           <div class="w-12 h-12 rounded-2xl bg-emeraldbrand-600 text-white flex items-center justify-center">
             <i data-lucide="users" class="w-6 h-6"></i>
           </div>
-          <h3 id="socialCard2Title" class="text-lg font-extrabold">Kajian Rutin & Majelis Taklim</h3>
+          <h3 id="socialCard2Title" class="text-lg font-extrabold">Kajian Rutin &amp; Majelis Taklim</h3>
           <p id="socialCard2Desc" class="text-sm text-emeraldbrand-100 leading-relaxed">
             Pembinaan keislaman untuk bapak-bapak, ibu-ibu majelis taklim, dan remaja masjid di Komplek Masjid Al-Muhajirin secara terjadwal.
           </p>
@@ -928,7 +948,7 @@
           <div class="w-12 h-12 rounded-2xl bg-terracotta-500 text-white flex items-center justify-center">
             <i data-lucide="ambulance" class="w-6 h-6"></i>
           </div>
-          <h3 id="socialCard3Title" class="text-lg font-extrabold">Tanggap Sosial & Layanan Warga</h3>
+          <h3 id="socialCard3Title" class="text-lg font-extrabold">Tanggap Sosial &amp; Layanan Warga</h3>
           <p id="socialCard3Desc" class="text-sm text-emeraldbrand-100 leading-relaxed">
             Aksi peduli bencana, khitanan massal, pengelolaan ZISWAF, dan dukungan kegiatan kemasyarakatan bersama pengurus lingkungan setempat.
           </p>
@@ -944,10 +964,10 @@
         <div class="space-y-2.5">
           <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-terracotta-100 text-terracotta-700 text-xs font-bold uppercase tracking-wider">
             <i data-lucide="newspaper" class="w-3.5 h-3.5"></i>
-            <span>Kabar & Dokumentasi</span>
+            <span>Kabar &amp; Dokumentasi</span>
           </span>
           <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900">
-            Berita & Kegiatan Yayasan
+            Berita &amp; Kegiatan Yayasan
           </h2>
           <p class="text-sm sm:text-base text-slate-600">
             Informasi terbaru kegiatan TKIT Imanulhaq, TPQ Imanulhaq, serta aksi sosial Masjid Al-Muhajirin.
@@ -964,7 +984,7 @@
             <option value="ALL">Semua Kategori</option>
             <option value="TKIT Imanulhaq">TKIT Imanulhaq</option>
             <option value="TPQ Imanulhaq">TPQ Imanulhaq</option>
-            <option value="Sosial & Dakwah">Sosial & Dakwah</option>
+            <option value="Sosial & Dakwah">Sosial &amp; Dakwah</option>
             <option value="Pengumuman">Pengumuman</option>
           </select>
         </div>
@@ -984,7 +1004,7 @@
         <div class="lg:col-span-7 space-y-4">
           <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emeraldbrand-100 text-emeraldbrand-800 text-xs font-bold uppercase tracking-wider">
             <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
-            <span>Sekretariat & Kontak</span>
+            <span>Sekretariat &amp; Kontak</span>
           </span>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
             Hubungi Yayasan Imanulhaq
@@ -1019,7 +1039,7 @@
                 <img src="logoimanulhaq.png" alt="Logo Yayasan Imanulhaq" onerror="window.handleLogoFallback(this)" />
               </div>
               <div>
-                <h3 class="font-extrabold text-base">Layanan Informasi & PPDB</h3>
+                <h3 class="font-extrabold text-base">Layanan Informasi &amp; PPDB</h3>
                 <p class="text-xs text-emeraldbrand-200">Senin – Sabtu | 08.00 – 17.00 WIB</p>
               </div>
             </div>
@@ -1047,11 +1067,11 @@
             </div>
             <div>
               <span class="block text-base font-extrabold text-white">YAYASAN IMANULHAQ</span>
-              <span class="block text-xs text-terracotta-400 font-semibold">Perum Telaga Murni • Sejak 2004</span>
+              <span class="block text-xs text-terracotta-400 font-semibold">Perum Telaga Murni • Sejak 2024</span>
             </div>
           </div>
           <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-            Lembaga pendidikan Islam (TKIT Imanulhaq & TPQ Imanulhaq) dan gerakan sosial kemasyarakatan di Komplek Masjid Al-Muhajirin Perum Telaga Murni Blok E, Cikarang Barat.
+            Lembaga pendidikan Islam (TKIT Imanulhaq &amp; TPQ Imanulhaq) dan gerakan sosial kemasyarakatan di Komplek Masjid Al-Muhajirin Perum Telaga Murni Blok E, Cikarang Barat.
           </p>
         </div>
 
@@ -1062,7 +1082,7 @@
             <li><a href="#struktur-organisasi" class="hover:text-terracotta-400 transition">Struktur Organisasi</a></li>
             <li><a href="#unit-tkit" onclick="selectUnitTab('tkit')" class="hover:text-terracotta-400 transition">TKIT Imanulhaq</a></li>
             <li><a href="#unit-tpq" onclick="selectUnitTab('tpq')" class="hover:text-terracotta-400 transition">TPQ Imanulhaq</a></li>
-            <li><a href="#berita-kegiatan" class="hover:text-terracotta-400 transition">Berita & Kegiatan</a></li>
+            <li><a href="#berita-kegiatan" class="hover:text-terracotta-400 transition">Berita &amp; Kegiatan</a></li>
           </ul>
         </div>
 
@@ -1118,7 +1138,7 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL LOGIN ADMIN ==================== -->
+  <!-- ==================== MODAL LOGIN ADMIN (TANPA TEKS KREDENSIAL) ==================== -->
   <div id="adminLoginModal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4">
     <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-slate-200 space-y-5">
       <div class="flex justify-between items-start">
@@ -1128,7 +1148,7 @@
           </div>
           <div>
             <h3 class="text-lg font-extrabold text-slate-900">Akses Panel Admin</h3>
-            <p class="text-xs text-slate-500">Kelola Berita & Konten Yayasan</p>
+            <p class="text-xs text-slate-500">Kelola Berita &amp; Konten Yayasan</p>
           </div>
         </div>
         <button onclick="closeAdminLoginModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 cursor-pointer">
@@ -1168,7 +1188,7 @@
           </div>
           <div>
             <h3 class="text-base sm:text-lg font-extrabold">Panel Administrator Yayasan Imanulhaq</h3>
-            <p class="text-xs text-emeraldbrand-200">Manajemen Berita Kegiatan & Editor Konten Website</p>
+            <p class="text-xs text-emeraldbrand-200">Manajemen Berita Kegiatan &amp; Editor Konten Website</p>
           </div>
         </div>
 
@@ -1185,10 +1205,10 @@
       <!-- Main Admin Tabs -->
       <div class="px-5 sm:px-8 pt-3 bg-sandbg border-b border-slate-200 flex flex-wrap gap-2">
         <button id="adminMainTabNewsBtn" onclick="switchAdminMainTab('news')" class="px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-extrabold bg-white text-terracotta-600 border-t border-x border-slate-200 cursor-pointer">
-          📰 Kelola Berita & Kegiatan
+          Kelola Berita &amp; Kegiatan
         </button>
         <button id="adminMainTabCmsBtn" onclick="switchAdminMainTab('cms')" class="px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-extrabold text-slate-600 hover:text-emeraldbrand-800 cursor-pointer">
-          ✏️ Edit Konten Website (Profil, Pengurus, TKIT/TPQ)
+          Edit Konten Website (Profil, Pengurus, TKIT/TPQ)
         </button>
       </div>
 
@@ -1222,7 +1242,7 @@
                   <select id="newsCategoryInput" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-sm">
                     <option value="TKIT Imanulhaq">TKIT Imanulhaq</option>
                     <option value="TPQ Imanulhaq">TPQ Imanulhaq</option>
-                    <option value="Sosial & Dakwah">Sosial & Dakwah</option>
+                    <option value="Sosial & Dakwah">Sosial &amp; Dakwah</option>
                     <option value="Pengumuman">Pengumuman</option>
                   </select>
                 </div>
@@ -1240,12 +1260,15 @@
               <div>
                 <label class="block text-xs font-bold text-slate-700 mb-1">Foto Berita (Pilih File atau Preset Repo)</label>
                 <input type="file" id="newsImageFileInput" accept="image/*" onchange="handleNewsImageUpload(event)" class="w-full text-xs text-slate-600 file:mr-3 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-emeraldbrand-100 file:text-emeraldbrand-800 hover:file:bg-emeraldbrand-200" />
-                <div class="flex gap-2 mt-2">
+                <div class="flex flex-wrap gap-2 mt-2">
                   <button type="button" onclick="setNewsPresetImage('masjid.jpg')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-300 text-[11px] font-semibold hover:bg-slate-50 cursor-pointer">
-                    Pakai masjid.jpg
+                    masjid.jpg
                   </button>
                   <button type="button" onclick="setNewsPresetImage('imanulhaq.jpg')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-300 text-[11px] font-semibold hover:bg-slate-50 cursor-pointer">
-                    Pakai imanulhaq.jpg
+                    imanulhaq.jpg
+                  </button>
+                  <button type="button" onclick="setNewsPresetImage('imanulhaq1.webp')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-300 text-[11px] font-semibold hover:bg-slate-50 cursor-pointer">
+                    imanulhaq1.webp
                   </button>
                 </div>
                 <input type="text" id="newsImageUrlInput" value="masjid.jpg" placeholder="Atau masukkan nama file / URL gambar" class="mt-2 w-full px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-xs" />
@@ -1281,11 +1304,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
               <!-- Blok Profil & Visi Misi -->
               <div class="p-5 rounded-2xl bg-sandbg border border-slate-200 space-y-3.5">
-                <h4 class="text-sm font-extrabold text-emeraldbrand-900 uppercase tracking-wider">1. Profil, Visi Misi & Kontak</h4>
-                <div>
-                  <label class="block text-xs font-bold text-slate-700 mb-1">Judul Utama Hero</label>
-                  <input type="text" id="cmsHeroTitle" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-sm" />
-                </div>
+                <h4 class="text-sm font-extrabold text-emeraldbrand-900 uppercase tracking-wider">1. Profil, Visi Misi &amp; Kontak</h4>
                 <div>
                   <label class="block text-xs font-bold text-slate-700 mb-1">Paragraf Profil 1</label>
                   <textarea id="cmsProfileP1" rows="3" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-xs"></textarea>
@@ -1316,7 +1335,7 @@
 
               <!-- Blok Struktur Organisasi & Unit Pendidikan -->
               <div class="p-5 rounded-2xl bg-sandbg border border-slate-200 space-y-3.5">
-                <h4 class="text-sm font-extrabold text-terracotta-700 uppercase tracking-wider">2. Pengurus & Unit Pendidikan</h4>
+                <h4 class="text-sm font-extrabold text-terracotta-700 uppercase tracking-wider">2. Pengurus &amp; Unit Pendidikan</h4>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
                     <label class="block text-xs font-bold text-slate-700 mb-1">Dewan Pendiri (pisahkan koma)</label>
@@ -1377,15 +1396,19 @@
     </div>
   </div>
 
+  <!-- ==================== NOTIFICATION TOAST ==================== -->
+  <div id="toastBanner" class="hidden fixed bottom-5 right-5 z-50 bg-emeraldbrand-900 text-white px-5 py-3 rounded-2xl shadow-xl border border-emeraldbrand-700 text-xs sm:text-sm font-bold">
+    Perubahan berhasil disimpan.
+  </div>
+
   <!-- ==================== APPLICATION JAVASCRIPT ==================== -->
   <script>
-    const STORAGE_KEY = "imanulhaq_cms_v9";
+    const STORAGE_KEY = "imanulhaq_cms_v10";
     const ADMIN_AUTH_KEY = "imanulhaq_admin_logged_in";
 
     const DEFAULT_STATE = {
       cms: {
-        heroTitle: "Membentuk Generasi Qur'ani & Menebar Manfaat Sosial Umat",
-        profileP1: "Yayasan Imanulhaq merupakan lembaga sosial dan pendidikan Islam yang berkedudukan di Komplek Masjid Al-Muhajirin, Perumahan Telaga Murni Blok E, Kecamatan Cikarang Barat, Kabupaten Bekasi. Sejak berdiri pada tahun 2004, yayasan berkomitmen menjadi mitra orang tua dan masyarakat dalam membina generasi yang berakhlak mulia, cerdas, dan mencintai Al-Qur'an.",
+        profileP1: "Yayasan Imanulhaq merupakan lembaga sosial dan pendidikan Islam yang berkedudukan di Komplek Masjid Al-Muhajirin, Perumahan Telaga Murni Blok E, Kecamatan Cikarang Barat, Kabupaten Bekasi. Sejak berdiri pada tahun 2024, yayasan berkomitmen menjadi mitra orang tua dan masyarakat dalam membina generasi yang berakhlak mulia, cerdas, dan mencintai Al-Qur'an.",
         profileP2: "Dalam menjalankan amanahnya, Yayasan Imanulhaq mengelola dua unit pendidikan unggulan yakni TKIT Imanulhaq untuk pendidikan usia dini terpadu serta TPQ Imanulhaq untuk pembelajaran baca-tulis dan hafalan Al-Qur'an, yang bersinergi erat dengan program sosial kemasyarakatan di lingkungan Perum Telaga Murni.",
         visi: "“Terwujudnya lembaga pendidikan Islam dan sosial kemasyarakatan yang unggul, amanah, dan berdaya guna dalam membentuk generasi Qur'ani yang berakhlakul karimah.”",
         phone: "0812-8800-2003",
@@ -1408,8 +1431,8 @@
           category: "TKIT Imanulhaq",
           date: "2026-05-12",
           publisher: "Tri Dini Juheriyah, S.Pd.",
-          image: "imanulhaq.jpg",
-          fallbackKind: "tkit",
+          image: "imanulhaq1.webp",
+          fallbackKind: "sekolah",
           body: "Yayasan Imanulhaq membuka pendaftaran peserta didik baru untuk unit TKIT Imanulhaq (Kelompok A dan Kelompok B) serta pendaftaran santri baru TPQ Imanulhaq bertempat di Komplek Masjid Al-Muhajirin, Perum Telaga Murni Blok E, Cikarang Barat.\n\nOrang tua dapat langsung meninjau ruang belajar dan sarana bermain edukatif bersama dewan guru setiap hari kerja pukul 08.00 – 15.00 WIB."
         },
         {
@@ -1431,11 +1454,128 @@
           image: "masjid.jpg",
           fallbackKind: "masjid",
           body: "Bidang Sosial & Kemasyarakatan Yayasan Imanulhaq bersinergi dengan DKM Masjid Al-Muhajirin menyalurkan paket santunan kepada anak-anak yatim dan keluarga dhuafa di lingkungan Perumahan Telaga Murni dan sekitarnya.\n\nTerima kasih kepada seluruh donatur dan jamaah yang senantiasa mendukung program sosial yayasan."
+        },
+        {
+          id: "news-4",
+          title: "Kegiatan Bermain Edukatif & Senam Sehat Pagi Anak TKIT Imanulhaq",
+          category: "TKIT Imanulhaq",
+          date: "2026-03-10",
+          publisher: "Humas TKIT Imanulhaq",
+          image: "imanulhaq.jpg",
+          fallbackKind: "tkit",
+          body: "Keceriaan terpancar dari wajah peserta didik TKIT Imanulhaq saat mengikuti kegiatan senam sehat pagi dan permainan motorik di halaman bermain sekolah.\n\nMelalui aktivitas fisik yang terarah dan aman, anak-anak dilatih untuk percaya diri, bekerja sama, serta menjaga kesehatan sejak usia dini."
         }
       ]
     };
 
     let appState = loadAppState();
+
+    // ==================== HERO NEWS SLIDER (5 BERITA TERBARU) ====================
+    let heroSlides = [];
+    let currentHeroSlide = 0;
+    let heroSliderTimer = null;
+    const HERO_SLIDE_INTERVAL = 6000;
+
+    function getFallbackKindByImage(imgPath, category) {
+      if (imgPath === "imanulhaq1.webp") return "sekolah";
+      if (category === "TKIT Imanulhaq") return "tkit";
+      return "masjid";
+    }
+
+    function initHeroSlider() {
+      heroSlides = [...appState.news]
+        .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
+        .slice(0, 5);
+
+      if (heroSlides.length === 0) return;
+      if (currentHeroSlide >= heroSlides.length) currentHeroSlide = 0;
+
+      renderHeroSlide();
+      startHeroSliderAutoplay();
+    }
+
+    function renderHeroSlide() {
+      const track = document.getElementById("heroSliderTrack");
+      const dots = document.getElementById("heroSliderDots");
+      if (!track || !dots || heroSlides.length === 0) return;
+
+      const item = heroSlides[currentHeroSlide];
+      const fbKind = getFallbackKindByImage(item.image, item.category);
+      const badgeBg = item.category === "TKIT Imanulhaq" ? "bg-terracotta-500" : "bg-emeraldbrand-700";
+
+      track.innerHTML = `
+        <img src="${item.image}" alt="${item.title}"
+             onerror="window.handlePhotoFallback(this, '${fbKind}')"
+             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-900/25 to-transparent"></div>
+        <div class="absolute bottom-4 left-4 right-16 text-white z-10">
+          <div class="flex flex-wrap items-center gap-2 mb-1.5">
+            <span class="inline-block px-2.5 py-0.5 rounded-md ${badgeBg} text-[10px] sm:text-[11px] font-bold uppercase tracking-wider">
+              ${item.category}
+            </span>
+            <span class="text-[11px] text-slate-200 font-medium">
+              ${formatDateIndo(item.date)}
+            </span>
+          </div>
+          <h2 class="text-sm sm:text-base font-extrabold leading-snug line-clamp-2 drop-shadow-sm">
+            ${item.title}
+          </h2>
+          <span class="inline-block text-[11px] text-terracotta-200 font-semibold mt-1">
+            Klik untuk baca selengkapnya →
+          </span>
+        </div>
+      `;
+
+      dots.innerHTML = heroSlides.map((_, idx) => `
+        <button type="button" onclick="goToHeroSlide(${idx})" aria-label="Slide ${idx + 1}"
+                class="h-2 rounded-full transition-all cursor-pointer ${idx === currentHeroSlide ? 'w-5 bg-terracotta-500' : 'w-2 bg-white/60 hover:bg-white'}"></button>
+      `).join("");
+    }
+
+    function nextHeroSlide() {
+      if (heroSlides.length <= 1) return;
+      currentHeroSlide = (currentHeroSlide + 1) % heroSlides.length;
+      renderHeroSlide();
+    }
+
+    function prevHeroSlide() {
+      if (heroSlides.length <= 1) return;
+      currentHeroSlide = (currentHeroSlide - 1 + heroSlides.length) % heroSlides.length;
+      renderHeroSlide();
+    }
+
+    function goToHeroSlide(index) {
+      currentHeroSlide = index;
+      renderHeroSlide();
+      startHeroSliderAutoplay();
+    }
+
+    function openCurrentHeroNews() {
+      const item = heroSlides[currentHeroSlide];
+      if (item) openNewsDetail(item.id);
+    }
+
+    function startHeroSliderAutoplay() {
+      if (heroSliderTimer) clearInterval(heroSliderTimer);
+      if (heroSlides.length > 1) {
+        heroSliderTimer = setInterval(nextHeroSlide, HERO_SLIDE_INTERVAL);
+      }
+    }
+
+    function pauseHeroSlider() {
+      if (heroSliderTimer) clearInterval(heroSliderTimer);
+    }
+
+    function resumeHeroSlider() {
+      startHeroSliderAutoplay();
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toastBanner");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      setTimeout(() => el.classList.add("hidden"), 3000);
+    }
 
     function loadAppState() {
       try {
@@ -1457,7 +1597,7 @@
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
       } catch (e) {
-        alert("Penyimpanan browser penuh. Gunakan gambar berukuran lebih kecil.");
+        showToast("Penyimpanan browser penuh. Gunakan gambar berukuran lebih kecil.");
       }
     }
 
@@ -1470,16 +1610,17 @@
     }
 
     function applyCmsToDom() {
-      const c = appState.cms;      
+      const c = appState.cms;
       document.getElementById("topbarAddress").textContent = c.address;
       document.getElementById("topbarPhone").querySelector("span").textContent = c.phone;
       document.getElementById("heroBadgeLocation").textContent = c.address;
-      //document.getElementById("heroTitle").textContent = c.heroTitle;
-      
+
+      // Kunci warna permanen pada Judul Hero agar tidak tertimpa menjadi hitam
       const heroTitleEl = document.getElementById("heroTitle");
-        if (heroTitleEl) {
-        heroTitleEl.innerHTML = `Membentuk <span class="text-emeraldbrand-800">Generasi Qur'ani</span> &amp; Menebar <span class="text-terracotta-500">Manfaat Sosial</span> Umat`;
-        }
+      if (heroTitleEl) {
+        heroTitleEl.innerHTML = `Membentuk <span style="color:#065F46;">Generasi Qur'ani</span> &amp; Menebar <span style="color:#EA7632;">Manfaat Sosial</span> Umat`;
+      }
+
       document.getElementById("profileParagraph1").textContent = c.profileP1;
       document.getElementById("profileParagraph2").textContent = c.profileP2;
       document.getElementById("visiText").textContent = c.visi;
@@ -1491,7 +1632,7 @@
       const cleanWa = c.phone.replace(/[^0-9]/g, "").replace(/^0/, "62");
       document.getElementById("whatsappBtn").href = `https://wa.me/${cleanWa}`;
 
-      // Struktur Organisasi
+      // Struktur Organisasi (tanpa badge '2 Anggota')
       const pendiriArr = c.pendiri.split(",").map(s => s.trim()).filter(Boolean);
       document.getElementById("orgPendiriList").innerHTML = pendiriArr.map((name, idx) => `
         <li class="flex items-center gap-3 p-3 rounded-xl bg-emeraldbrand-50/70 border border-emeraldbrand-100">
@@ -1543,7 +1684,7 @@
         const badgeColor = item.category === "TKIT Imanulhaq"
           ? "bg-terracotta-500 text-white"
           : "bg-emeraldbrand-800 text-white";
-        const fbKind = item.category === "TKIT Imanulhaq" ? "tkit" : "masjid";
+        const fbKind = getFallbackKindByImage(item.image, item.category);
 
         return `
           <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-card flex flex-col justify-between group hover:-translate-y-1 transition-all">
@@ -1556,8 +1697,8 @@
               </div>
               <div class="p-6 space-y-3">
                 <div class="flex items-center justify-between text-xs text-slate-500">
-                  <span>📅 ${formatDateIndo(item.date)}</span>
-                  <span class="truncate max-w-[140px]">✍️ ${item.publisher}</span>
+                  <span>${formatDateIndo(item.date)}</span>
+                  <span class="truncate max-w-[150px] font-semibold text-slate-600">${item.publisher}</span>
                 </div>
                 <h3 class="text-lg font-extrabold text-slate-900 line-clamp-2 group-hover:text-emeraldbrand-800 transition">
                   ${item.title}
@@ -1581,7 +1722,7 @@
     function openNewsDetail(id) {
       const item = appState.news.find(n => n.id === id);
       if (!item) return;
-      const fbKind = item.category === "TKIT Imanulhaq" ? "tkit" : "masjid";
+      const fbKind = getFallbackKindByImage(item.image, item.category);
       const imgEl = document.getElementById("modalNewsImg");
       imgEl.dataset.fallbackStep = "0";
       imgEl.onerror = function() { window.handlePhotoFallback(this, fbKind); };
@@ -1638,10 +1779,8 @@
 
     function updateHeaderAdminState() {
       const label = document.getElementById("headerAdminBtnLabel");
-      if (isAdminLoggedIn()) {
-        label.textContent = "Dashboard Admin";
-      } else {
-        label.textContent = "Akses Admin";
+      if (label) {
+        label.textContent = isAdminLoggedIn() ? "Dashboard Admin" : "Akses Admin";
       }
     }
 
@@ -1668,6 +1807,7 @@
         closeAdminLoginModal();
         updateHeaderAdminState();
         openAdminDashboard();
+        showToast("Berhasil masuk sebagai Administrator.");
       } else {
         document.getElementById("adminLoginError").classList.remove("hidden");
       }
@@ -1677,6 +1817,7 @@
       sessionStorage.removeItem(ADMIN_AUTH_KEY);
       updateHeaderAdminState();
       closeAdminDashboard();
+      showToast("Anda telah keluar dari Panel Admin.");
     }
 
     function openAdminDashboard() {
@@ -1741,6 +1882,7 @@
         if (idx !== -1) {
           appState.news[idx] = { ...appState.news[idx], title, category, date, publisher, image, body };
         }
+        showToast("Berita berhasil diperbarui.");
       } else {
         appState.news.unshift({
           id: "news-" + Date.now(),
@@ -1751,11 +1893,13 @@
           image,
           body
         });
+        showToast("Berita baru berhasil dipublikasikan.");
       }
 
       persistAppState();
       renderPublicNews();
       renderAdminNewsList();
+      initHeroSlider();
       resetNewsForm();
     }
 
@@ -1770,17 +1914,18 @@
       document.getElementById("newsImageUrlInput").value = item.image;
       document.getElementById("newsBodyInput").value = item.body;
 
-      document.getElementById("newsFormHeading").textContent = "✏️ Edit Berita";
+      document.getElementById("newsFormHeading").textContent = "Edit Berita";
       document.getElementById("newsSubmitBtn").textContent = "Simpan Perubahan Berita";
       document.getElementById("cancelEditNewsBtn").classList.remove("hidden");
     }
 
     function deleteNewsItem(id) {
-      if (!confirm("Hapus berita kegiatan ini?")) return;
       appState.news = appState.news.filter(n => n.id !== id);
       persistAppState();
       renderPublicNews();
       renderAdminNewsList();
+      initHeroSlider();
+      showToast("Berita telah dihapus.");
     }
 
     function resetNewsForm() {
@@ -1809,7 +1954,7 @@
       }
 
       container.innerHTML = list.map(item => {
-        const fbKind = item.category === "TKIT Imanulhaq" ? "tkit" : "masjid";
+        const fbKind = getFallbackKindByImage(item.image, item.category);
         return `
           <div class="p-3.5 rounded-2xl bg-sandbg border border-slate-200 flex items-center justify-between gap-3">
             <div class="flex items-center gap-3 min-w-0">
@@ -1836,7 +1981,6 @@
     // ==================== ADMIN CMS CONTENT EDITOR ====================
     function populateCmsForm() {
       const c = appState.cms;
-      document.getElementById("cmsHeroTitle").value = c.heroTitle;
       document.getElementById("cmsProfileP1").value = c.profileP1;
       document.getElementById("cmsProfileP2").value = c.profileP2;
       document.getElementById("cmsVisi").value = c.visi;
@@ -1857,7 +2001,6 @@
     function saveCmsContent(e) {
       e.preventDefault();
       appState.cms = {
-        heroTitle: document.getElementById("cmsHeroTitle").value.trim(),
         profileP1: document.getElementById("cmsProfileP1").value.trim(),
         profileP2: document.getElementById("cmsProfileP2").value.trim(),
         visi: document.getElementById("cmsVisi").value.trim(),
@@ -1876,24 +2019,28 @@
       };
       persistAppState();
       applyCmsToDom();
-      alert("Perubahan konten website berhasil disimpan dan diterapkan.");
+      showToast("Perubahan konten website berhasil disimpan dan diterapkan.");
     }
 
     function resetCmsToDefault() {
-      if (!confirm("Kembalikan seluruh konten profil dan susunan pengurus ke data bawaan?")) return;
       appState.cms = JSON.parse(JSON.stringify(DEFAULT_STATE.cms));
       persistAppState();
       applyCmsToDom();
       populateCmsForm();
+      showToast("Konten website telah dikembalikan ke data awal.");
     }
 
     // ==================== INITIALIZE ====================
     document.addEventListener("DOMContentLoaded", function() {
       applyCmsToDom();
       renderPublicNews();
+      initHeroSlider();
       updateHeaderAdminState();
       if (window.lucide) {
         lucide.createIcons();
+      }
+      if (window.location.hash === "#admin") {
+        openAdminAccess();
       }
     });
   </script>
